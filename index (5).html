@@ -1,0 +1,2165 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>OLIULLAH STORE — অনলাইন মুদি দোকান</title>
+<meta name="description" content="OLIULLAH STORE, বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ — ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেলসহ চাল-ডাল, তেল-মসলা, ডিম-দুধ, সবজি, ফল ও প্রতিদিনের সব মুদি পণ্য ঘরে বসে অর্ডার করুন। সারা দেশে ক্যাশ অন ডেলিভারি।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Archivo:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0e4d2e; --green2:#14663d; --deep:#082e1c;
+  --turmeric:#f2b705; --terra:#c7502b; --terra-d:#a53e20;
+  --bg:#edf3ea; --card:#ffffff; --ink:#1c2b21; --muted:#5d6f62;
+  --line:#d8e2d4; --soft:#e3efe0; --wa:#1faa55;
+  --shadow:0 6px 18px rgba(14,77,46,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.bn{font-variant-numeric:tabular-nums}
+
+/* ---------- header : cream bazaar plate + wooden signboard ---------- */
+/* circled logo + signboard block: sticks to the top while scrolling */
+header{position:sticky;top:0;z-index:40;color:var(--ink);
+  background:
+    radial-gradient(rgba(20,102,61,.10) 1.6px,transparent 1.7px),
+    linear-gradient(180deg,#fffaf0 0%,#fdf0cd 62%,#f7e3ac 100%);
+  background-size:22px 22px,100% 100%}
+/* search / bell / cart strip below the signboard: scrolls away */
+.searchstrip{color:var(--ink);
+  background:
+    radial-gradient(rgba(20,102,61,.10) 1.6px,transparent 1.7px),
+    linear-gradient(180deg,#f7e3ac 0%,#fdf0cd 55%,#fff3cf 100%);
+  background-size:22px 22px,100% 100%;
+  box-shadow:0 4px 14px rgba(90,60,10,.22);border-bottom:4px solid var(--green)}
+.hbar.signbar{padding-top:14px;padding-bottom:7px}
+.hbar.searchbar{padding-top:7px}
+.hbar{display:flex;align-items:center;gap:11px 14px;padding-top:8px;padding-bottom:13px;flex-wrap:wrap;position:relative;z-index:2}
+.signwrap{flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:16px}
+.plate{position:relative;width:92px;height:92px;flex:0 0 92px;border-radius:50%;display:grid;place-items:center;font-size:48px;
+  background:radial-gradient(circle at 35% 30%,#fffdf4,#ffe9a8 58%,#f2b705);
+  border:5px solid var(--green);
+  box-shadow:0 6px 14px rgba(90,60,10,.3),inset 0 -8px 14px rgba(160,100,0,.25)}
+/* red dashed ring rotating around the round logo plate */
+.plate::after{content:"";position:absolute;inset:-13px;border-radius:50%;
+  border:4px dashed #d32f2f;pointer-events:none;will-change:transform;
+  animation:plateRingSpin 7s linear infinite}
+@keyframes plateRingSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.plate::after{animation:none}}
+/* wooden plank signboard */
+.signboard{position:relative;text-align:center;border-radius:14px;padding:15px 30px 12px;
+  background:
+    repeating-linear-gradient(180deg,rgba(0,0,0,.16) 0 2px,transparent 2px 34px),
+    linear-gradient(180deg,#8a5a2b,#6f421c 55%,#5d3615);
+  border:3px solid #4a2b0e;box-shadow:inset 0 2px 0 rgba(255,220,160,.45),inset 0 -6px 12px rgba(0,0,0,.35),0 6px 16px rgba(90,60,10,.35)}
+.signboard::before,.signboard::after{content:"";position:absolute;top:9px;width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ffe9a8,#a87b1e);box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.signboard::before{left:10px}.signboard::after{right:10px}
+.logo{min-width:0}
+.logo .name{font-family:"Archivo","Hind Siliguri",sans-serif;font-size:clamp(32px,6.5vw,58px);font-weight:900;line-height:1.02;letter-spacing:.5px;
+  text-transform:uppercase;white-space:nowrap;color:#fff6d8;text-shadow:0 3px 0 rgba(0,0,0,.45),0 6px 14px rgba(0,0,0,.4)}
+.logo .name em{font-style:normal;color:#ffd94d}
+.logo a.name{display:inline-block;cursor:pointer}
+.logo a.name:hover{filter:brightness(1.12)}
+.logo a.name:focus-visible{outline:3px solid var(--turmeric);outline-offset:4px;border-radius:8px}
+.logo .sub{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:800;color:#fff;background:var(--green2);
+  padding:3px 15px;border-radius:999px;border:2px solid #bfe0cc;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.logo .loc{display:inline-flex;align-items:center;gap:3px;margin-top:7px;font-size:13px;font-weight:800;color:#ffe9a8;line-height:1.3}
+.logo .loc:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.search{flex:1;display:flex;background:#fff;border:3px solid var(--green);border-radius:999px;overflow:hidden;min-width:170px;
+  box-shadow:0 6px 16px rgba(90,60,10,.2)}
+.search:focus-within{box-shadow:0 0 0 3px var(--turmeric),0 6px 16px rgba(90,60,10,.2)}
+.search input{flex:1;border:0;padding:11px 16px;font-size:15px;min-width:0;color:var(--ink);background:transparent}
+.search input:focus{outline:none}
+.search button{border:0;background:var(--green);color:#fff;padding:0 19px;font-weight:800;font-size:15px;min-height:44px}
+.cartbtn{position:relative;border:2.5px solid #7a2d14;background:linear-gradient(180deg,#d95f36,var(--terra) 60%,var(--terra-d));color:#fff;border-radius:999px;padding:11px 18px;min-height:46px;
+  display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800;box-shadow:0 6px 16px rgba(122,45,20,.35)}
+.cartbtn:active{transform:scale(.97)}
+.langbtn{flex:0 0 auto;white-space:nowrap;border:2.5px solid var(--green);background:#fff;color:var(--green);
+  border-radius:999px;padding:11px 15px;min-height:46px;font-size:15px;font-weight:800;
+  box-shadow:0 6px 16px rgba(14,77,46,.22)}
+.langbtn:active{transform:scale(.97)}
+.cartbtn .count{position:absolute;top:-8px;right:-4px;background:var(--turmeric);color:var(--deep);min-width:24px;height:24px;border-radius:999px;
+  display:grid;place-items:center;font-size:13px;font-weight:800;padding:0 5px;border:2.5px solid #fff6d8;box-shadow:0 3px 8px rgba(0,0,0,.3)}
+.bellbtn{background:var(--green)!important;border:2.5px solid #fff6d8;box-shadow:0 6px 16px rgba(14,77,46,.3)}
+.bellbtn .count{border-color:#fff6d8!important}
+.awning{display:none}
+
+/* ---------- hero ---------- */
+.hero{margin:18px 0 6px;background:linear-gradient(120deg,var(--green2),var(--green) 55%,var(--deep));color:#fff;border-radius:22px;
+  padding:30px clamp(18px,4vw,44px);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero::after{content:"🍚 🥚 🍌 🧅 🍅 🌶️ 🥛 🍪";position:absolute;right:14px;bottom:6px;font-size:clamp(24px,4vw,42px);
+  letter-spacing:8px;opacity:.22;pointer-events:none;white-space:nowrap}
+.hero h1{margin:0 0 8px;font-size:clamp(26px,5vw,42px);line-height:1.25;font-weight:700;max-width:640px}
+.hero h1 em{font-style:normal;color:var(--turmeric)}
+.hero p{margin:0;color:#d6ecdd;font-size:clamp(15px,2.4vw,17.5px);max-width:560px;line-height:1.6;position:relative;z-index:1}
+
+/* ---------- categories ---------- */
+.cats{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 4px}
+.catbtn{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;
+  font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:7px;transition:border-color .15s,background-color .15s,color .15s}
+.catbtn:hover{border-color:var(--green2)}
+.catbtn.on{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 5px 14px rgba(14,77,46,.3)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 12px;flex-wrap:wrap}
+.toolbar h2{margin:0;font-size:clamp(19px,3.4vw,24px)}
+.toolbar .found{color:var(--muted);font-size:14px}
+.sort{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600}
+.sort select{border:2px solid var(--line);border-radius:10px;padding:9px 10px;background:#fff;min-height:44px;color:var(--ink)}
+
+/* ---------- product grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+@media(min-width:680px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1020px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 3px 12px rgba(14,77,46,.08);
+  display:flex;flex-direction:column;border:1px solid var(--line)}
+.thumb{height:118px;display:grid;place-items:center;font-size:62px;position:relative;
+  background-image:radial-gradient(rgba(14,77,46,.10) 1.6px,transparent 1.7px);background-size:16px 16px}
+.badge{position:absolute;top:9px;left:9px;background:var(--terra);color:#fff;font-size:12.5px;font-weight:700;
+  padding:3px 10px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.fresh{background:var(--green2)}
+.badge.pure{background:linear-gradient(135deg,#e8a400,#c7502b);color:#fff;border:1.5px solid #fff3c4;font-size:13px;padding:4px 11px}
+.purebanner{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;
+  margin:14px 0 2px;border:2.5px solid #d99a06;border-radius:18px;padding:15px 18px;min-height:58px;
+  background:linear-gradient(100deg,#fff6d8,#ffe9a8 55%,#ffd94d);color:#4a2b0e;
+  font-size:clamp(15.5px,2.6vw,18.5px);font-weight:800;line-height:1.45;box-shadow:0 8px 20px rgba(180,120,0,.25)}
+.purebanner:active{transform:scale(.99)}
+.purebanner .go{flex:0 0 auto;background:var(--green);color:#fff;border-radius:999px;padding:8px 15px;font-size:14.5px;white-space:nowrap}
+.cbody{padding:12px 13px 13px;display:flex;flex-direction:column;gap:3px;flex:1}
+.cbody .cat{font-size:12px;color:var(--green2);font-weight:700}
+.cbody h3{margin:0;font-size:16.5px;line-height:1.35}
+.cbody .en{font-size:12.5px;color:var(--muted)}
+.pricerow{margin-top:auto;padding-top:9px;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price{font-size:20px;font-weight:700;color:var(--green)}
+.price small{font-size:13px;color:var(--muted);font-weight:600}
+.old{font-size:14px;color:#9db3a2;text-decoration:line-through}
+.addbtn{margin-top:9px;border:0;background:var(--green);color:#fff;border-radius:11px;padding:11px;min-height:46px;
+  font-size:15.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px}
+.addbtn:active{transform:scale(.98)}
+.stepper{margin-top:9px;display:flex;align-items:center;justify-content:space-between;background:var(--soft);
+  border:2px solid var(--green2);border-radius:11px;overflow:hidden}
+.stepper button{border:0;background:transparent;width:48px;min-height:46px;font-size:21px;font-weight:700;color:var(--green)}
+.stepper .q{font-weight:700;font-size:16px}
+.empty{grid-column:1/-1;text-align:center;padding:44px 16px;color:var(--muted);font-size:16px}
+.empty .big{font-size:52px;display:block;margin-bottom:8px}
+
+/* ---------- sections ---------- */
+section.block{margin:38px 0}
+section.block>h2{font-size:clamp(20px,3.6vw,26px);margin:0 0 6px}
+section.block>.lead{color:var(--muted);margin:0 0 18px;line-height:1.6}
+.steps{display:grid;grid-template-columns:1fr;gap:13px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 3px 12px rgba(14,77,46,.07)}
+.step .ic{font-size:38px}
+.step h3{margin:8px 0 5px;font-size:17.5px}
+.step p{margin:0;color:var(--muted);line-height:1.65;font-size:15px}
+.step .no{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--turmeric);
+  color:var(--deep);font-weight:700;font-size:14px;margin-left:6px;vertical-align:2px}
+
+/* ---------- tracking ---------- */
+.trackbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.trackform{display:flex;gap:10px;flex-wrap:wrap}
+.trackform input{flex:1;min-width:200px;border:2px solid var(--line);border-radius:11px;padding:12px 15px;font-size:16px;min-height:50px;text-transform:uppercase}
+.trackform input:focus{outline:none;border-color:var(--green2)}
+.btn{border:0;border-radius:11px;padding:12px 22px;min-height:50px;font-size:16px;font-weight:700;background:var(--green);color:#fff}
+.btn.terra{background:var(--terra)}
+.btn.wa{background:var(--wa)}
+.btn.ghost{background:#fff;color:var(--green);border:2px solid var(--green2)}
+.btn:active{transform:scale(.98)}
+.trackresult{margin-top:18px;display:none}
+.trackresult.show{display:block}
+.timeline{display:flex;flex-direction:column;gap:0;margin-top:14px}
+.tl{display:flex;gap:13px;position:relative;padding-bottom:20px}
+.tl:last-child{padding-bottom:2px}
+.tl::before{content:"";position:absolute;left:16px;top:36px;bottom:0;width:3px;background:var(--line);border-radius:3px}
+.tl:last-child::before{display:none}
+.tl.done::before{background:var(--green2)}
+.tl .dot{width:35px;height:35px;flex:0 0 35px;border-radius:50%;background:#fff;border:3px solid var(--line);
+  display:grid;place-items:center;font-size:16px;z-index:1}
+.tl.done .dot{background:var(--green2);border-color:var(--green2);color:#fff}
+.tl h4{margin:4px 0 2px;font-size:16px}
+.tl p{margin:0;color:var(--muted);font-size:14px}
+.tl:not(.done) h4{color:var(--muted)}
+.invmeta{background:var(--soft);border:1.5px dashed var(--green2);border-radius:12px;padding:13px 16px;line-height:1.75;font-size:15px}
+
+/* ---------- footer ---------- */
+footer{background:var(--deep);color:#cfe6d6;margin-top:46px}
+footer .cols{display:grid;grid-template-columns:1fr;gap:24px;padding:34px 0 10px}
+@media(min-width:760px){footer .cols{grid-template-columns:1.4fr 1fr}}
+footer h3{color:#fff;margin:0 0 10px;font-size:18px}
+footer h3.brand{font-family:"Archivo","Hind Siliguri",sans-serif;font-size:clamp(22px,4vw,28px);font-weight:900;letter-spacing:.5px;text-transform:uppercase;line-height:1.15}
+footer h3.brand em{font-style:normal;color:var(--turmeric)}
+footer p,footer li{line-height:1.75;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0}
+footer a{display:inline-flex;align-items:center;gap:8px;padding:7px 0;min-height:36px}
+footer a:hover{color:var(--turmeric)}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding:15px 0 calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  font-size:13.5px;color:#9fc4ab;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- cart drawer ---------- */
+.overlay{position:fixed;inset:0;background:rgba(8,46,28,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
+.overlay.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,94vw);background:#fff;z-index:70;display:none;flex-direction:column;
+  box-shadow:-8px 0 24px rgba(0,0,0,.25)}
+.drawer.show{display:flex;animation:slideIn .25s ease}
+@keyframes slideIn{from{transform:translateX(105%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.drawer.show{animation:none}}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;background:var(--green);color:#fff}
+.dhead h3{margin:0;font-size:19px}
+.xbtn{border:0;background:rgba(255,255,255,.16);color:#fff;width:42px;height:42px;border-radius:50%;font-size:19px;display:grid;place-items:center}
+.dbody{flex:1;overflow-y:auto;padding:14px 18px}
+.citem{display:flex;gap:12px;padding:13px 0;border-bottom:1.5px dashed var(--line)}
+.citem .th{width:56px;height:56px;flex:0 0 56px;border-radius:13px;display:grid;place-items:center;font-size:32px}
+.citem h4{margin:0;font-size:15.5px;line-height:1.35}
+.citem .u{color:var(--muted);font-size:13px}
+.citem .row{display:flex;align-items:center;justify-content:space-between;margin-top:7px;gap:8px}
+.mini{display:flex;align-items:center;border:2px solid var(--line);border-radius:999px;overflow:hidden}
+.mini button{border:0;background:#fff;width:38px;min-height:38px;font-size:18px;font-weight:700;color:var(--green)}
+.mini .q{min-width:30px;text-align:center;font-weight:700}
+.citem .amt{font-weight:700;color:var(--green);font-size:16px}
+.del{border:0;background:none;color:var(--terra);font-size:13.5px;font-weight:600;padding:8px 4px;min-height:36px}
+.dfoot{border-top:2px solid var(--line);padding:16px 18px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:#fbfdfb}
+.totrow{display:flex;justify-content:space-between;font-size:15.5px;padding:3px 0}
+.totrow.grand{font-size:19px;font-weight:700;color:var(--green);border-top:1.5px dashed var(--line);margin-top:7px;padding-top:10px}
+.dfoot .btn{width:100%;margin-top:12px}
+.cartempty{text-align:center;color:var(--muted);padding:46px 10px;font-size:16px;line-height:1.7}
+.cartempty .big{font-size:56px;display:block}
+
+/* ---------- checkout / invoice modal ---------- */
+.modal{position:fixed;inset:0;z-index:80;display:none;overflow-y:auto;background:rgba(8,46,28,.6);padding:14px}
+.modal.show{display:block}
+.sheet{max-width:640px;margin:22px auto;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.sheet .shead{background:var(--green);color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sheet .shead h3{margin:0;font-size:20px}
+.sheet .sbody{padding:20px 22px 24px}
+.field{margin-bottom:15px}
+.field label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:11px;padding:12px 14px;font-size:16px;min-height:50px;background:#fff;color:var(--ink)}
+.field textarea{min-height:74px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--green2)}
+.field .err{color:var(--terra-d);font-size:13.5px;margin-top:5px;display:none;font-weight:600}
+.field.bad input,.field.bad textarea{border-color:var(--terra)}
+.field.bad .err{display:block}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:2px solid var(--line);border-radius:13px;padding:13px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;min-height:56px;background:#fff}
+.opt input{width:20px;height:20px;min-height:0;padding:0;margin-top:2px;accent-color:var(--green);flex:0 0 20px}
+.opt b{display:block;font-size:15.5px}
+.opt small{color:var(--muted);font-size:13px;line-height:1.45;display:block}
+.opt.sel{border-color:var(--green2);background:var(--soft)}
+.paybox{display:none;background:#fdf6e0;border:1.5px dashed var(--turmeric);border-radius:13px;padding:15px 16px;margin-top:12px;line-height:1.75;font-size:15px}
+.paybox.show{display:block}
+.paybox .num{font-size:21px;font-weight:700;letter-spacing:1px;color:var(--deep)}
+.summary{background:var(--soft);border-radius:13px;padding:15px 17px;margin:18px 0 4px}
+.invoice{border:2px dashed var(--green2);border-radius:14px;padding:18px;background:#fdfefb}
+.invoice h4{margin:0 0 4px;font-size:18px;color:var(--green)}
+.invoice .shop{font-family:"Archivo","Hind Siliguri",sans-serif;font-size:clamp(22px,5vw,28px);font-weight:900;letter-spacing:.5px;text-transform:uppercase;color:var(--green);line-height:1.15;margin-bottom:2px}
+.invoice .shop em{font-style:normal;color:var(--terra)}
+.invoice .shopsub{font-size:13.5px;color:var(--muted);font-weight:600;margin-bottom:10px}
+.invoice table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+.invoice td,.invoice th{padding:7px 4px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top}
+.invoice td.r,.invoice th.r{text-align:right;white-space:nowrap}
+.success-ic{font-size:58px;text-align:center}
+.sheet .actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:18px}
+@media(min-width:560px){.sheet .actions{grid-template-columns:1fr 1fr}}
+.sheet .actions .btn{width:100%}
+
+/* ---------- floating cart bar (mobile) ---------- */
+.floatbar{position:fixed;left:12px;right:12px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  z-index:50;background:var(--terra);color:#fff;border:0;border-radius:999px;padding:15px 20px;min-height:56px;
+  display:none;align-items:center;justify-content:space-between;font-size:16px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.floatbar.show{display:flex}
+@media(min-width:760px){.floatbar{display:none!important}}
+.toast{position:fixed;left:50%;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;font-weight:600;z-index:90;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- bell + admin ---------- */
+.bellbtn{position:relative;border:0;background:rgba(255,255,255,.16);color:#fff;width:48px;height:48px;border-radius:50%;
+  font-size:22px;display:grid;place-items:center;flex:0 0 48px}
+.bellbtn:active{transform:scale(.95)}
+.bellbtn .count{position:absolute;top:-5px;right:-5px;background:var(--terra);color:#fff;min-width:23px;height:23px;border-radius:999px;
+  display:grid;place-items:center;font-size:12.5px;font-weight:700;padding:0 5px;border:2px solid var(--green)}
+.bellbtn .count[hidden]{display:none}
+.adminbtn{border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#ffe9a8;border-radius:999px;
+  padding:8px 16px;min-height:40px;font-size:14.5px;font-weight:700}
+.adminbtn:hover{background:rgba(255,255,255,.12);color:#fff}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.citem .th img{width:100%;height:100%;object-fit:cover;border-radius:13px}
+.notice{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:13px;background:#fdfefb}
+.notice img{width:100%;max-height:280px;object-fit:cover;border-radius:11px;margin-bottom:10px}
+.notice p{margin:0;line-height:1.7;font-size:15.5px;white-space:pre-wrap}
+.notice .when{color:var(--muted);font-size:13px;margin-top:8px}
+.sheet.wide{max-width:880px}
+.pinbox{max-width:380px;margin:26px auto;text-align:center}
+.pinbox .lock{font-size:56px}
+.pinbox input{width:100%;text-align:center;font-size:26px;letter-spacing:8px;border:2px solid var(--line);
+  border-radius:13px;padding:14px;min-height:60px;margin:14px 0 6px}
+.pinbox input:focus{outline:none;border-color:var(--green2)}
+.pinerr{color:var(--terra-d);font-weight:700;min-height:24px;font-size:14.5px}
+.admnote{background:#fdf6e0;border:1.5px dashed var(--turmeric);border-radius:13px;padding:13px 16px;
+  line-height:1.7;font-size:14.5px;margin-bottom:16px;display:flex;gap:10px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabbtn{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;min-height:44px;font-size:15px;font-weight:700;color:var(--ink)}
+.tabbtn.on{background:var(--green);border-color:var(--green);color:#fff}
+.admsec>h4{margin:4px 0 14px;font-size:18px;color:var(--green)}
+.admform{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:600px){.admform{grid-template-columns:1fr 1fr}.admform .full{grid-column:1/-1}}
+.admform .field select{width:100%;border:2px solid var(--line);border-radius:11px;padding:12px 14px;font-size:16px;min-height:50px;background:#fff;color:var(--ink)}
+.admform .field select:focus{outline:none;border-color:var(--green2)}
+.field input[type=file]{padding:11px 14px;background:var(--soft)}
+.preview{max-width:190px;max-height:150px;border-radius:12px;margin-top:10px;border:2px solid var(--line);object-fit:cover}
+.preview[hidden]{display:none}
+.emojipick{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.emojipick button{border:1.5px solid var(--line);background:#fff;border-radius:10px;width:44px;height:44px;font-size:22px}
+.admrow{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1.5px dashed var(--line);flex-wrap:wrap}
+.admrow .th{width:54px;height:54px;flex:0 0 54px;border-radius:12px;display:grid;place-items:center;font-size:30px;overflow:hidden;background:var(--soft)}
+.admrow .th img{width:100%;height:100%;object-fit:cover}
+.admrow .info{flex:1;min-width:150px}
+.admrow .info b{display:block;font-size:15.5px;line-height:1.4}
+.admrow .info small{color:var(--muted);font-size:13px;line-height:1.5;display:block}
+.admrow .acts{display:flex;gap:7px;flex-wrap:wrap}
+.smbtn{border:2px solid var(--line);background:#fff;border-radius:10px;padding:8px 13px;min-height:42px;font-size:14px;font-weight:700;color:var(--ink)}
+.smbtn.green{background:var(--green);border-color:var(--green);color:#fff}
+.smbtn.red{color:var(--terra-d);border-color:#ecc4b8}
+.smbtn:active{transform:scale(.97)}
+.hidetag{display:inline-block;background:#f3e4f0;color:#7a3b6e;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin-left:6px}
+.admempty{text-align:center;color:var(--muted);padding:30px 10px;line-height:1.7}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btnrow .btn{flex:1;min-width:170px}
+
+/* ---------- logos & payment badges ---------- */
+.walogo{width:22px;height:22px;flex:0 0 22px;vertical-align:-5px}
+.walogo .bubble{fill:#25d366}.walogo .phone{fill:#fff}
+.btn.wa .walogo{width:24px;height:24px;flex-basis:24px}
+.btn.wa .walogo .bubble{fill:#fff}.btn.wa .walogo .phone{fill:#128c4a}
+.btn.wa{gap:9px}
+.paybadge{display:inline-flex;align-items:center;gap:4px;color:#fff;font-weight:800;font-size:13px;line-height:1;
+  padding:5px 10px;border-radius:999px;vertical-align:-2px;white-space:nowrap;letter-spacing:.2px}
+.paybadge.bkash{background:linear-gradient(135deg,#e2136e,#c40e5c);box-shadow:0 3px 8px rgba(226,19,110,.35)}
+.paybadge.nagad{background:linear-gradient(135deg,#f26522,#d63c14);box-shadow:0 3px 8px rgba(238,64,35,.35)}
+.opt b{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.field label .paybadge,.field label .walogo{margin-right:2px}
+footer .payline{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:7px 0}
+/* ---------- product order/add buttons ---------- */
+.cardacts{display:flex;flex-direction:column;gap:8px;margin-top:9px}
+.cardacts .addbtn,.cardacts .stepper{margin-top:0;width:100%}
+.orderbtn{border:0;background:var(--terra);color:#fff;border-radius:11px;padding:11px;min-height:46px;width:100%;
+  font-size:15.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(199,80,43,.3)}
+.orderbtn:active{transform:scale(.98)}
+/* order buttons blink to catch the eye — transform + opacity only, so the
+   GPU composites it with no repaint; only on-screen buttons animate */
+.orderbtn,.btn.blinkorder{position:relative;isolation:isolate;overflow:hidden}
+.orderbtn::before,.btn.blinkorder::before{content:"";position:absolute;inset:0;z-index:-1;
+  border-radius:inherit;background:#d32f2f;opacity:0;pointer-events:none}
+.orderbtn::after,.btn.blinkorder::after{content:"";position:absolute;inset:0;z-index:-1;
+  border-radius:inherit;border:3px solid var(--turmeric);opacity:0;pointer-events:none}
+.orderbtn.blinking,.btn.blinkorder{animation:orderBlink .85s ease-in-out infinite;will-change:transform}
+.orderbtn.blinking::before,.btn.blinkorder::before,
+.orderbtn.blinking::after,.btn.blinkorder::after{animation:orderBlinkGlow .85s ease-in-out infinite}
+@keyframes orderBlink{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+@keyframes orderBlinkGlow{0%,100%{opacity:0}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){
+  .orderbtn.blinking,.btn.blinkorder,
+  .orderbtn.blinking::before,.btn.blinkorder::before,
+  .orderbtn.blinking::after,.btn.blinkorder::after{animation:none}}
+/* ---------- mobile / PC sizing ---------- */
+html,body{overflow-x:clip}
+.hbar{gap:12px}
+.logo{flex:1 1 auto}
+.search{flex:1 1 240px}
+.bellbtn{margin-right:2px}
+.cartbtn{flex:0 0 auto;white-space:nowrap;margin-right:3px}
+.totrow{gap:12px}.totrow>*{min-width:0}
+.floatbar span{min-width:0}
+.invoice td,.invoice th{overflow-wrap:anywhere}
+@media(max-width:759px){
+  .wrap{padding:0 12px}
+  .hbar{gap:10px;padding-top:6px;padding-bottom:11px}
+  .signwrap{gap:11px}
+  .plate{width:60px;height:60px;flex-basis:60px;font-size:31px;border-width:4px;outline-offset:3px}
+  .signboard{flex:1;padding:11px 8px 9px;border-radius:12px}
+  .logo .name{font-size:clamp(22px,7.2vw,33px);letter-spacing:0}
+  .logo .sub{font-size:11px;padding:2px 9px;white-space:nowrap}.logo .loc{font-size:11.5px;margin-top:5px}
+  .search{flex:1 1 110px;min-width:94px}
+  .langbtn{padding:9px 11px;font-size:14px}
+  /* search gets its own full row; bell / basket / language sit on the next */
+  .searchbar .search{flex:1 1 100%;order:1}
+  .searchbar .bellbtn{order:2}
+  .searchbar .cartbtn{order:3;margin-left:auto}
+  .searchbar .langbtn{order:4}
+  .search input{padding:11px 12px}
+  .search button{padding:0 13px}
+  .purebanner{padding:13px 14px;font-size:15px;gap:10px}
+  .purebanner .go{padding:7px 12px;font-size:13.5px}
+  .cartbtn{padding:10px 14px;font-size:14.5px}
+  .hero{margin-top:14px;padding:24px 18px;border-radius:18px}
+  .hero h1{font-size:clamp(24px,6.4vw,32px)}
+  .grid{gap:10px}
+  .thumb{height:104px;font-size:54px}
+  .cbody{padding:11px}
+  .cats{gap:8px}.catbtn{padding:8px 13px;font-size:14.5px}
+  .toolbar{align-items:flex-start}
+  .sort select{max-width:52vw}
+  .opts{grid-template-columns:1fr}
+  .modal{padding:10px}
+  .sheet{margin:10px auto;border-radius:16px}
+  .sheet .shead{padding:15px 16px}.sheet .sbody{padding:16px 16px 20px}
+  .trackbox{padding:17px}
+  .trackform input{min-width:0;flex:1 1 100%}
+  .trackform .btn{flex:1 1 100%}
+  .drawer{width:min(430px,96vw)}
+  section.block{margin:30px 0}
+  footer .cols{gap:18px;padding-top:28px}
+}
+@media(max-width:380px){
+  .plate{width:56px;height:56px;flex-basis:56px;font-size:29px}
+  .logo .name{font-size:21px}
+  .bellbtn{width:44px;height:44px;flex-basis:44px;font-size:20px}
+  .cartbtn{padding:9px 12px;font-size:14px}
+  .thumb{height:92px;font-size:47px}
+  .cbody h3{font-size:15px}.price{font-size:18px}
+  .orderbtn,.addbtn{font-size:14.5px;padding:10px 6px}
+  .badge{font-size:11.5px;padding:3px 8px}
+}
+@media(min-width:760px){
+  .cats{gap:7px}
+  .catbtn{padding:8px 13px;font-size:14.5px}
+  .search{max-width:none}
+  .opts{grid-template-columns:1fr 1fr 1fr}
+  #areaOpts{grid-template-columns:1fr 1fr}
+}
+/* ---------- sticky signboard: one fixed size, compositor-smooth ----------
+   No shrink-on-scroll: animating height/font/padding reflows the whole page
+   every frame and makes the pinned header stutter. The board keeps its size
+   and the browser's native sticky movement stays smooth. */
+header{will-change:transform;transform:translateZ(0);backface-visibility:hidden;
+  box-shadow:0 6px 16px rgba(90,60,10,.20)}
+/* keep anchored sections clear of the sticky signboard */
+section.block,#grid,.hero{scroll-margin-top:172px}
+@media(max-width:759px){section.block,#grid,.hero{scroll-margin-top:158px}}
+</style>
+</head>
+<body id="top">
+
+<header id="siteHeader">
+  <div class="wrap hbar signbar">
+    <div class="signwrap">
+      <span class="plate" aria-hidden="true">🧺</span>
+      <div class="signboard">
+        <div class="logo" aria-label="OLIULLAH STORE">
+          <a class="name" id="shopName" href="#top" aria-label="OLIULLAH STORE — ক্লিক করলে পেজের উপরে যাবেন" title="ক্লিক করলে উপরে যাবেন">OLIULLAH <em>STORE</em></a><br>
+          <span class="sub">🛒 অনলাইন মুদি দোকান • Online Grocery</span><br>
+          <a class="loc" data-loclink href="#" target="_blank" rel="noopener">📍 বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="searchstrip">
+  <div class="wrap hbar searchbar">
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="🔍 চাল, ডিম, খেজুরের গুড়…" aria-label="পণ্য খুঁজুন">
+      <button type="submit">🔍 খুঁজুন</button>
+    </form>
+    <button class="bellbtn" id="bellBtn" type="button" aria-label="নোটিস দেখুন">🔔<span class="count" id="bellCount" hidden>০</span></button>
+    <button class="cartbtn" id="cartBtn" type="button">🛒 ঝুড়ি <span class="count" id="cartCount">০</span></button>
+    <button class="langbtn" id="langBtn" type="button" aria-label="Switch to English / ইংরেজিতে দেখুন">🌐 EN</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>বাজারের সদাই এখন <em>ঘরে বসেই</em> 🛍️</h1>
+    <p>🌴 খেজুর ও খেজুরের গুড়, 🍯 মধু, 🫒 সরিষার তেল, 🌱 চিয়া সিড আর 🥜 হানি নাট — <b>১০০% খাঁটি</b> পণ্যসহ চাল-ডাল থেকে সবজি-ফল, প্রতিদিনের সব মুদি পণ্য সঠিক ওজন আর ন্যায্য দামে। অর্ডার করুন, পণ্য হাতে পেয়ে টাকা দিন।</p>
+  </div>
+
+  <button type="button" class="purebanner" id="pureBanner">
+    <span>🌴 খেজুরের গুড় &nbsp;•&nbsp; 🍯 মধু &nbsp;•&nbsp; 🫒 সরিষার তেল &nbsp;•&nbsp; 🌱 চিয়া সিড &nbsp;•&nbsp; 🥜 হানি নাট — সবই ১০০% খাঁটি ✅</span>
+    <span class="go">দেখুন →</span>
+  </button>
+
+  <nav class="cats" id="cats" aria-label="পণ্যের ক্যাটাগরি"></nav>
+
+  <div class="toolbar">
+    <div>
+      <h2 id="gridTitle">🛒 সব পণ্য</h2>
+      <span class="found" id="foundText"></span>
+    </div>
+    <label class="sort">↕️ সাজান
+      <select id="sortSel" aria-label="দাম অনুযায়ী সাজান">
+        <option value="pop">⭐ জনপ্রিয় আগে</option>
+        <option value="low">💲 দাম: কম থেকে বেশি</option>
+        <option value="high">💰 দাম: বেশি থেকে কম</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <section class="block" id="howto">
+    <h2>📋 কীভাবে অর্ডার করবেন?</h2>
+    <p class="lead">মাত্র তিন ধাপে বাজার পৌঁছে যাবে আপনার দরজায়।</p>
+    <div class="steps">
+      <div class="step"><span class="ic">🧺</span><h3><span class="no">১</span>পণ্য ঝুড়িতে নিন</h3>
+        <p>পছন্দের পণ্যে “🛍️ অর্ডার” বা “🛒➕ যোগ করুন” চাপুন। কেজি বা পিস — যেভাবে দরকার সেভাবেই পরিমাণ ঠিক করুন।</p></div>
+      <div class="step"><span class="ic">🧾</span><h3><span class="no">২</span>নাম-ঠিকানা দিন</h3>
+        <p>চেকআউটে নাম, মোবাইল নম্বর আর ঠিকানা লিখুন। অর্ডার হলেই ইনভয়েস নম্বর পেয়ে যাবেন।</p></div>
+      <div class="step"><span class="ic">🚚</span><h3><span class="no">৩</span>পণ্য পেয়ে টাকা দিন</h3>
+        <p>💵 ক্যাশ অন ডেলিভারিতে পণ্য হাতে পেয়ে টাকা দিন, অথবা <span class="paybadge bkash">🕊️ bKash</span> / <span class="paybadge nagad">নগদ</span>-এ আগেই পাঠিয়ে দিন।</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="tracking">
+    <h2>🔎 অর্ডার ট্র্যাক করুন</h2>
+    <p class="lead">অর্ডারের পর পাওয়া ইনভয়েস নম্বরটি লিখলেই অর্ডারের অবস্থা দেখতে পাবেন।</p>
+    <div class="trackbox">
+      <form class="trackform" id="trackForm">
+        <input id="trackInput" type="text" placeholder="🧾 ইনভয়েস নম্বর লিখুন (যেমন: OS-XXXXXX)" aria-label="ইনভয়েস নম্বর" autocomplete="off">
+        <button class="btn" type="submit">🔎 খুঁজুন</button>
+      </form>
+      <div class="trackresult" id="trackResult"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3 class="brand" id="footBrand">🧺 OLIULLAH <em>STORE</em></h3>
+        <p>প্রতিদিনের মুদি বাজার এখন অনলাইনে। ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেলসহ চাল-ডাল, সবজি-ফল — সঠিক ওজন, টাটকা পণ্য আর ন্যায্য দাম — এটাই আমাদের প্রতিশ্রুতি।</p>
+        <p><a data-loclink href="#" target="_blank" rel="noopener">📍 বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ</a></p>
+        <p>🕘 খোলা: প্রতিদিন সকাল ৯টা — রাত ১০টা</p>
+      </div>
+      <div>
+        <h3>📞 যোগাযোগ</h3>
+        <ul>
+          <li><a id="waLink" href="https://wa.me/8801782167613" target="_blank" rel="noopener"><svg class="walogo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="bubble" d="M16 2.8A13.2 13.2 0 0 0 4.9 22.4L3 29l6.8-1.8A13.2 13.2 0 1 0 16 2.8z"/><path class="phone" d="M11.3 8.2c.3-.7 1.2-1 1.9-.5l1.8 1.5c.5.4.6 1.1.3 1.7l-.9 1.4c1 2 2.7 3.7 4.7 4.7l1.4-.9c.6-.3 1.3-.2 1.7.3l1.5 1.8c.5.6.2 1.6-.5 1.9-6.2 2.5-14.4-5.7-11.9-11.9z"/></svg> WhatsApp: ০১৭৮২১৬৭৬১৩</a></li>
+          <li><a id="callLink" href="tel:+8801782167613">📞 কল করুন: ০১৭৮২১৬৭৬১৩</a></li>
+          <li><a data-loclink data-suffix=" (Google Maps)" href="#" target="_blank" rel="noopener">📍 বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ (Google Maps)</a></li>
+          <li class="payline">💳 <span class="paybadge bkash">🕊️ bKash</span> <span class="bkashNum">০১৭৮২১৬৭৬১৩</span> <span class="paybadge nagad">নগদ</span> <span>💵 ক্যাশ অন ডেলিভারি</span></li>
+          <li><a href="#tracking">🧾 অর্ডার ট্র্যাক করুন</a></li>
+          <li><a href="#howto">📋 কীভাবে অর্ডার করবেন</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span id="copyName">© OLIULLAH STORE — সর্বস্বত্ব সংরক্ষিত</span>
+      <span id="copyDel">🚚 ঢাকার ভিতরে ৳৮০ • ঢাকার বাইরে ৳১৫০</span>
+      <button class="adminbtn" id="adminBtn" type="button">👨‍💼 অ্যাডমিন</button>
+    </div>
+  </div>
+</footer>
+
+<button class="floatbar" id="floatBar" type="button">
+  <span id="floatText">🛒 ঝুড়ি দেখুন</span><span id="floatTotal"></span>
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" aria-label="আপনার ঝুড়ি">
+  <div class="dhead"><h3>🛒 আপনার ঝুড়ি</h3><button class="xbtn" id="drawerClose" type="button" aria-label="বন্ধ করুন">✕</button></div>
+  <div class="dbody" id="drawerBody"></div>
+  <div class="dfoot" id="drawerFoot"></div>
+</aside>
+
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="চেকআউট">
+  <div class="sheet">
+    <div class="shead"><h3>🧾 অর্ডার সম্পন্ন করুন</h3><button class="xbtn" data-close="checkoutModal" type="button" aria-label="বন্ধ করুন">✕</button></div>
+    <div class="sbody">
+      <form id="checkoutForm" novalidate>
+        <div class="field" id="fName">
+          <label for="inName">👤 আপনার নাম</label>
+          <input id="inName" type="text" placeholder="যেমন: মোঃ রহিম উদ্দিন" autocomplete="name">
+          <div class="err">অনুগ্রহ করে আপনার নাম লিখুন।</div>
+        </div>
+        <div class="field" id="fPhone">
+          <label for="inPhone">📱 মোবাইল নম্বর</label>
+          <input id="inPhone" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX" autocomplete="tel" maxlength="11">
+          <div class="err">সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (01 দিয়ে শুরু)।</div>
+        </div>
+        <div class="field" id="fAddr">
+          <label for="inAddr">🏠 পুরো ঠিকানা</label>
+          <textarea id="inAddr" placeholder="বাসা/হোল্ডিং, রোড, এলাকা, জেলা"></textarea>
+          <div class="err">ডেলিভারির জন্য পুরো ঠিকানা লিখুন।</div>
+        </div>
+
+        <div class="field">
+          <label>🚚 ডেলিভারি এলাকা</label>
+          <div class="opts" id="areaOpts">
+            <label class="opt sel"><input type="radio" name="area" value="inside" checked aria-label="ঢাকার ভিতরে, ডেলিভারি চার্জ ৮০ টাকা">
+              <span><b>🏙️ ঢাকার ভিতরে</b><small id="areaInTxt">ডেলিভারি চার্জ ৳৮০</small></span></label>
+            <label class="opt"><input type="radio" name="area" value="outside" aria-label="ঢাকার বাইরে, ডেলিভারি চার্জ ১৫০ টাকা">
+              <span><b>🌾 ঢাকার বাইরে</b><small id="areaOutTxt">ডেলিভারি চার্জ ৳১৫০</small></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>💳 পেমেন্টের মাধ্যম</label>
+          <div class="opts" id="payOpts">
+            <label class="opt sel"><input type="radio" name="pay" value="cod" checked aria-label="ক্যাশ অন ডেলিভারি">
+              <span><b>💵 ক্যাশ অন ডেলিভারি</b><small>পণ্য হাতে পেয়ে টাকা দিন</small></span></label>
+            <label class="opt"><input type="radio" name="pay" value="bkash" aria-label="বিকাশে সেন্ড মানি">
+              <span><b><span class="paybadge bkash">🕊️ bKash</span> বিকাশ</b><small>সেন্ড মানি: <span class="bkashNum">০১৭৮২১৬৭৬১৩</span> — TrxID দিন</small></span></label>
+            <label class="opt"><input type="radio" name="pay" value="nagad" aria-label="নগদে সেন্ড মানি">
+              <span><b><span class="paybadge nagad">নগদ</span> নগদ (Nagad)</b><small>সেন্ড মানি করে TrxID দিন</small></span></label>
+          </div>
+          <div class="paybox" id="payBox">
+            <div id="payBoxText"></div>
+            <div class="field" id="fTrx" style="margin:12px 0 0">
+              <label for="inTrx">🧾 Transaction ID (TrxID)</label>
+              <input id="inTrx" type="text" placeholder="যেমন: 9HX7K2LMNP" autocomplete="off" style="text-transform:uppercase">
+              <div class="err">টাকা পাঠানোর পর পাওয়া Transaction ID টি লিখুন।</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary" id="checkoutSummary"></div>
+        <button class="btn terra blinkorder" type="submit" style="width:100%;margin-top:16px;font-size:17px">✅ অর্ডার নিশ্চিত করুন</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="successModal" role="dialog" aria-modal="true" aria-label="অর্ডার সফল">
+  <div class="sheet">
+    <div class="shead"><h3>🎉 অর্ডার সফল হয়েছে</h3><button class="xbtn" data-close="successModal" type="button" aria-label="বন্ধ করুন">✕</button></div>
+    <div class="sbody">
+      <div class="success-ic">✅</div>
+      <p style="text-align:center;line-height:1.7;margin:6px 0 16px">ধন্যবাদ! আপনার অর্ডারটি গ্রহণ করা হয়েছে।<br>
+      নিচের <b>ইনভয়েস নম্বরটি</b> সংরক্ষণ করুন — এটি দিয়েই অর্ডার ট্র্যাক করতে পারবেন।</p>
+      <div class="invoice" id="invoiceBox"></div>
+      <div class="actions">
+        <a class="btn wa" id="waOrderBtn" href="#" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center"><svg class="walogo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="bubble" d="M16 2.8A13.2 13.2 0 0 0 4.9 22.4L3 29l6.8-1.8A13.2 13.2 0 1 0 16 2.8z"/><path class="phone" d="M11.3 8.2c.3-.7 1.2-1 1.9-.5l1.8 1.5c.5.4.6 1.1.3 1.7l-.9 1.4c1 2 2.7 3.7 4.7 4.7l1.4-.9c.6-.3 1.3-.2 1.7.3l1.5 1.8c.5.6.2 1.6-.5 1.9-6.2 2.5-14.4-5.7-11.9-11.9z"/></svg> WhatsApp-এ অর্ডার পাঠান</a>
+        <button class="btn ghost" id="dlInvoiceBtn" type="button">⬇️ ইনভয়েস ডাউনলোড</button>
+        <button class="btn" id="trackNowBtn" type="button">🔎 অর্ডার ট্র্যাক করুন</button>
+        <button class="btn ghost" data-close="successModal" type="button">🛍️ আরও বাজার করুন</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="noticeModal" role="dialog" aria-modal="true" aria-label="নোটিস">
+  <div class="sheet">
+    <div class="shead"><h3>🔔 দোকানের নোটিস</h3><button class="xbtn" data-close="noticeModal" type="button" aria-label="বন্ধ করুন">✕</button></div>
+    <div class="sbody" id="noticeList"></div>
+  </div>
+</div>
+
+<div class="modal" id="adminModal" role="dialog" aria-modal="true" aria-label="অ্যাডমিন প্যানেল">
+  <div class="sheet wide">
+    <div class="shead"><h3>👨‍💼 অ্যাডমিন প্যানেল</h3><button class="xbtn" data-close="adminModal" type="button" aria-label="বন্ধ করুন">✕</button></div>
+    <div class="sbody">
+
+      <div class="pinbox" id="pinGate">
+        <div class="lock">🔐</div>
+        <h3 style="margin:8px 0 4px" id="pinTitle">অ্যাডমিন PIN দিন</h3>
+        <p style="color:var(--muted);margin:0;line-height:1.6">শুধু দোকানের মালিকের জন্য।<br><small id="pinHint">এটি এই ডিভাইসের লক মাত্র, আসল নিরাপত্তা নয় — Firebase/backend যুক্ত হলে Gmail লগইনই আসল নিরাপত্তা দেবে।</small></p>
+        <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="••••" aria-label="অ্যাডমিন PIN" maxlength="8">
+        <div class="pinerr" id="pinErr"></div>
+        <button class="btn" id="pinUnlock" type="button" style="width:100%">🔓 ঢুকুন</button>
+      </div>
+
+      <div id="adminPanel" hidden>
+        <div class="admnote">
+          <span>💾 সব পরিবর্তন <b>এই ডিভাইসে</b> সেভ হচ্ছে — সঙ্গে সঙ্গে ওয়েবসাইটে দেখা যাবে। Firebase/backend যুক্ত হলে সব ডিভাইসে একসঙ্গে আপডেট হবে।</span>
+          <button class="smbtn" id="adminLock" type="button">🔒 লক করুন</button>
+        </div>
+
+        <nav class="tabs" id="admTabs" aria-label="অ্যাডমিন মেনু">
+          <button type="button" class="tabbtn on" data-tab="products">📦 পণ্য <span id="tabProdCount"></span></button>
+          <button type="button" class="tabbtn" data-tab="notices">📢 নোটিস</button>
+          <button type="button" class="tabbtn" data-tab="settings">⚙️ সেটিংস</button>
+          <button type="button" class="tabbtn" data-tab="trash">♻️ ফিরিয়ে আনুন <span id="tabTrashCount"></span></button>
+          <button type="button" class="tabbtn" data-tab="backup">💾 ব্যাকআপ</button>
+        </nav>
+
+        <!-- products -->
+        <section class="admsec" id="sec-products">
+          <h4 id="pfTitle">➕ নতুন পণ্য যোগ করুন</h4>
+          <form class="admform" id="productForm">
+            <div class="field"><label for="pfName">🏷️ পণ্যের নাম (বাংলা) *</label>
+              <input id="pfName" type="text" placeholder="যেমন: খেজুরের গুড় (পাটালি)"></div>
+            <div class="field"><label for="pfEn">🔤 নাম (English)</label>
+              <input id="pfEn" type="text" placeholder="যেমন: Date Palm Jaggery"></div>
+            <div class="field"><label for="pfCat">🗂️ ক্যাটাগরি</label>
+              <select id="pfCat"></select></div>
+            <div class="field"><label for="pfUnit">⚖️ একক (Unit)</label>
+              <input id="pfUnit" type="text" list="unitList" value="কেজি">
+              <datalist id="unitList">
+                <option value="কেজি"></option><option value="গ্রাম"></option><option value="লিটার"></option>
+                <option value="ডজন"></option><option value="হালি"></option><option value="পিস"></option>
+                <option value="প্যাকেট"></option><option value="বোতল"></option><option value="জার"></option><option value="বাটি"></option>
+              </datalist></div>
+            <div class="field"><label for="pfPrice">💰 দাম (টাকা) *</label>
+              <input id="pfPrice" type="number" inputmode="numeric" min="1" placeholder="যেমন: ৪৫০"></div>
+            <div class="field"><label for="pfOld">🏷️ আগের দাম (ছাড় থাকলে)</label>
+              <input id="pfOld" type="number" inputmode="numeric" min="0" placeholder="না থাকলে খালি রাখুন"></div>
+            <div class="field"><label for="pfTag">⭐ ব্যাজ লেখা (ঐচ্ছিক)</label>
+              <input id="pfTag" type="text" placeholder="যেমন: টাটকা / জনপ্রিয় / অফার"></div>
+            <div class="field"><label for="pfEmoji">😊 আইকন (ছবি না থাকলে)</label>
+              <input id="pfEmoji" type="text" value="🧺" maxlength="4">
+              <div class="emojipick" id="emojiPick"></div></div>
+            <div class="field full"><label for="pfPhoto">📷 পণ্যের ছবি (মোবাইল থেকে তুলুন/বাছুন)</label>
+              <input id="pfPhoto" type="file" accept="image/*">
+              <img class="preview" id="pfPreview" alt="পণ্যের ছবির প্রিভিউ" loading="lazy" decoding="async" hidden>
+              <div><button class="smbtn red" id="pfRemovePhoto" type="button" hidden>🗑️ ছবি সরান</button></div></div>
+            <div class="btnrow full">
+              <button class="btn" id="pfSave" type="submit">➕ পণ্য যোগ করুন</button>
+              <button class="btn ghost" id="pfCancel" type="button" hidden>✖️ বাতিল</button>
+            </div>
+          </form>
+          <h4 style="margin-top:26px">📦 সব পণ্য <span id="admProdCount" style="color:var(--muted);font-size:14px"></span></h4>
+          <div id="admProductList"></div>
+        </section>
+
+        <!-- notices -->
+        <section class="admsec" id="sec-notices" hidden>
+          <h4>📢 নতুন নোটিস দিন</h4>
+          <p style="color:var(--muted);margin:0 0 14px;line-height:1.65">নোটিস দিলে কাস্টমারের 🔔 বেলে লাল সংখ্যা দেখাবে। অফার, ছুটি, নতুন পণ্য — সব জানাতে পারবেন।</p>
+          <form class="admform" id="noticeForm">
+            <div class="field full"><label for="nfText">✍️ নোটিসের লেখা *</label>
+              <textarea id="nfText" placeholder="যেমন: 🎉 আজ থেকে খেজুরের গুড়ে ৫% ছাড়!"></textarea></div>
+            <div class="field full"><label for="nfPhoto">📷 ছবি (ঐচ্ছিক)</label>
+              <input id="nfPhoto" type="file" accept="image/*">
+              <img class="preview" id="nfPreview" alt="নোটিসের ছবির প্রিভিউ" loading="lazy" decoding="async" hidden>
+              <div><button class="smbtn red" id="nfRemovePhoto" type="button" hidden>🗑️ ছবি সরান</button></div></div>
+            <div class="btnrow full"><button class="btn terra" type="submit">📢 নোটিস প্রকাশ করুন</button></div>
+          </form>
+          <h4 style="margin-top:26px">🔔 প্রকাশিত নোটিস</h4>
+          <div id="admNoticeList"></div>
+        </section>
+
+        <!-- settings -->
+        <section class="admsec" id="sec-settings" hidden>
+          <h4>⚙️ দোকানের সেটিংস</h4>
+          <form class="admform" id="settingsForm">
+            <div class="field"><label for="sfName">🏪 দোকানের নাম</label>
+              <input id="sfName" type="text"></div>
+            <div class="field"><label for="sfLoc">📍 লোকেশন</label>
+              <input id="sfLoc" type="text"></div>
+            <div class="field"><label for="sfWa"><svg class="walogo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="bubble" d="M16 2.8A13.2 13.2 0 0 0 4.9 22.4L3 29l6.8-1.8A13.2 13.2 0 1 0 16 2.8z"/><path class="phone" d="M11.3 8.2c.3-.7 1.2-1 1.9-.5l1.8 1.5c.5.4.6 1.1.3 1.7l-.9 1.4c1 2 2.7 3.7 4.7 4.7l1.4-.9c.6-.3 1.3-.2 1.7.3l1.5 1.8c.5.6.2 1.6-.5 1.9-6.2 2.5-14.4-5.7-11.9-11.9z"/></svg> WhatsApp নম্বর (দেশের কোডসহ)</label>
+              <input id="sfWa" type="tel" inputmode="numeric" placeholder="8801XXXXXXXXX"></div>
+            <div class="field"><label for="sfCall">📞 কল নম্বর (দেশের কোডসহ)</label>
+              <input id="sfCall" type="tel" inputmode="numeric" placeholder="8801XXXXXXXXX"></div>
+            <div class="field"><label for="sfBkash"><span class="paybadge bkash">🕊️ bKash</span> বিকাশ নম্বর (সেন্ড মানি)</label>
+              <input id="sfBkash" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX"></div>
+            <div class="field"><label for="sfNagad"><span class="paybadge nagad">নগদ</span> নগদ নম্বর (সেন্ড মানি)</label>
+              <input id="sfNagad" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX"></div>
+            <div class="field"><label for="sfDelIn">🚚 ডেলিভারি চার্জ — ঢাকার ভিতরে (টাকা)</label>
+              <input id="sfDelIn" type="number" inputmode="numeric" min="0"></div>
+            <div class="field"><label for="sfDelOut">📦 ডেলিভারি চার্জ — ঢাকার বাইরে (টাকা)</label>
+              <input id="sfDelOut" type="number" inputmode="numeric" min="0"></div>
+            <div class="field full"><label for="sfGmail">📧 মালিকের Gmail (পরে backend লগইনের জন্য)</label>
+              <input id="sfGmail" type="email" placeholder="owner@gmail.com" autocomplete="email"></div>
+            <div class="field full"><label for="sfFirebase">☁️ Firebase Config (পরে backend যুক্ত করার জন্য — এখন খালি রাখলেও চলবে)</label>
+              <textarea id="sfFirebase" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}' style="font-family:monospace;font-size:13.5px"></textarea></div>
+            <div class="btnrow full"><button class="btn" type="submit">💾 সেটিংস সেভ করুন</button></div>
+          </form>
+
+          <h4 style="margin-top:28px">🔐 অ্যাডমিন PIN বদলান</h4>
+          <form class="admform" id="pinForm">
+            <div class="field"><label for="newPin">🔑 নতুন PIN (৪–৮ সংখ্যা)</label>
+              <input id="newPin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></div>
+            <div class="field"><label for="newPin2">🔑 আবার লিখুন</label>
+              <input id="newPin2" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></div>
+            <div class="btnrow full"><button class="btn terra" type="submit">🔐 PIN বদলান</button></div>
+          </form>
+        </section>
+
+        <!-- trash -->
+        <section class="admsec" id="sec-trash" hidden>
+          <h4>♻️ ফিরিয়ে আনুন (মুছে ফেলা জিনিস)</h4>
+          <p style="color:var(--muted);margin:0 0 8px;line-height:1.65">ভুল করে মুছে ফেললে এখান থেকে ফিরিয়ে আনতে পারবেন।</p>
+          <div id="admTrashList"></div>
+        </section>
+
+        <!-- backup -->
+        <section class="admsec" id="sec-backup" hidden>
+          <h4>💾 ব্যাকআপ</h4>
+          <p style="color:var(--muted);line-height:1.7;margin:0 0 16px">সব পণ্য, নোটিস আর সেটিংস এক ফাইলে ডাউনলোড করে রাখুন। মোবাইল বদলালে বা ডেটা মুছে গেলে ওই ফাইল থেকেই সব ফিরিয়ে আনা যাবে। ফাইলটি নিজের কাছে নিরাপদে রাখুন।</p>
+          <div class="btnrow">
+            <button class="btn" id="exportBtn" type="button">⬇️ ব্যাকআপ ডাউনলোড</button>
+            <label class="btn ghost" for="importFile" style="display:flex;align-items:center;justify-content:center;cursor:pointer">⬆️ ব্যাকআপ ফিরিয়ে আনুন</label>
+            <input id="importFile" type="file" accept=".json,application/json" hidden>
+          </div>
+          <h4 style="margin-top:28px;color:var(--terra-d)">⚠️ সব রিসেট করুন</h4>
+          <p style="color:var(--muted);line-height:1.7;margin:0 0 14px">সব পণ্য, নোটিস, সেটিংস মুছে প্রথম অবস্থায় ফিরে যাবে। PIN-ও মুছে যাবে — পরে আবার নতুন PIN বসাতে হবে।</p>
+          <button class="btn terra" id="resetBtn" type="button">🗑️ সব রিসেট করুন</button>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-label="নিশ্চিত করুন">
+  <div class="sheet" style="max-width:440px">
+    <div class="sbody" style="padding-top:26px;text-align:center">
+      <div style="font-size:48px">⚠️</div>
+      <p id="confirmText" style="line-height:1.7;font-size:16px;margin:10px 0 20px"></p>
+      <div class="btnrow">
+        <button class="btn terra" id="confirmYes" type="button">✅ হ্যাঁ, নিশ্চিত</button>
+        <button class="btn ghost" id="confirmNo" type="button">✖️ না, থাক</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ================= data ================= */
+var CATS = [
+  {id:"all",   bn:"সব পণ্য",       en:"All Products",    emoji:"🛒"},
+  {id:"khati", bn:"খাঁটি পণ্য",     en:"Pure Products",   emoji:"🍯"},
+  {id:"chal",  bn:"চাল-ডাল",       en:"Rice & Lentils",  emoji:"🍚"},
+  {id:"tel",   bn:"তেল-মসলা",      en:"Oil & Spices",    emoji:"🫒"},
+  {id:"chini", bn:"চিনি-লবণ",      en:"Sugar & Salt",    emoji:"🧂"},
+  {id:"dim",   bn:"ডিম-দুধ",       en:"Eggs & Milk",     emoji:"🥚"},
+  {id:"sobji", bn:"সবজি",          en:"Vegetables",      emoji:"🥬"},
+  {id:"fol",   bn:"ফল",            en:"Fruits",          emoji:"🍎"},
+  {id:"nasta", bn:"নাশতা/বিস্কুট",  en:"Snacks/Biscuits", emoji:"🍪"},
+  {id:"paniyo",bn:"পানীয়",         en:"Drinks",          emoji:"☕"}
+];
+/* ১০০% খাঁটি বিশেষ পণ্য — সবার আগে দেখানো হয়, অ্যাডমিন প্যানেল থেকে দাম বদলানো যায় */
+var PURE_PRODUCTS = [
+  {id:101, cat:"khati", bn:"আজওয়া খেজুর",              en:"Ajwa Dates (100% Pure)",            price:1450, old:1600, unit:"কেজি",  emoji:"🌴", bg:"#f3e2c7", tag:"১০০% খাঁটি"},
+  {id:102, cat:"khati", bn:"মরিয়ম খেজুর",              en:"Mariam Dates (100% Pure)",          price:950,  old:1050, unit:"কেজি",  emoji:"🌴", bg:"#fbe8cf", tag:"১০০% খাঁটি"},
+  {id:103, cat:"khati", bn:"সুক্কারি খেজুর",             en:"Sukkari Dates (100% Pure)",         price:1150, old:0,    unit:"কেজি",  emoji:"🌴", bg:"#fdf0c0", tag:"১০০% খাঁটি"},
+  {id:104, cat:"khati", bn:"খাঁটি মধু (সুন্দরবন)",       en:"Sundarban Honey (100% Pure)",       price:1350, old:1500, unit:"কেজি",  emoji:"🍯", bg:"#fdf3d8", tag:"১০০% খাঁটি"},
+  {id:105, cat:"khati", bn:"খাঁটি মধু (লিচু ফুল)",       en:"Litchi Flower Honey (100% Pure)",   price:800,  old:900,  unit:"কেজি",  emoji:"🐝", bg:"#fff3c4", tag:"১০০% খাঁটি"},
+  {id:106, cat:"khati", bn:"খাঁটি সরিষার তেল (ঘানিতে ভাঙা)", en:"Cold-Pressed Mustard Oil (100% Pure)", price:380, old:420, unit:"লিটার", emoji:"🫒", bg:"#f7ecc8", tag:"১০০% খাঁটি"}
+];
+/* মালিকের Facebook আইডি (মোঃ অলিউল্লাহ স্টোর) থেকে পাওয়া আরও খাঁটি পণ্য — দাম নমুনা, অ্যাডমিন প্যানেল থেকে বদলানো যায় */
+var FB_PURE_PRODUCTS = [
+  {id:108, cat:"khati", bn:"চিয়া সিড",          en:"Chia Seeds (100% Pure)",        price:680, old:750, unit:"কেজি", emoji:"🌱", bg:"#e6f2dc", tag:"১০০% খাঁটি"},
+  {id:109, cat:"khati", bn:"হানি নাট",           en:"Honey Nuts (100% Pure)",        price:850, old:950, unit:"জার",  emoji:"🥜", bg:"#fdf3d8", tag:"১০০% খাঁটি"}
+];
+/* Facebook আইডিতে আরও পাওয়া: খেজুরের গুড়ের তিন ধরন ও মিষ্টি — দাম নমুনা, অ্যাডমিন প্যানেল থেকে বদলানো যায় */
+var FB_MORE_PRODUCTS = [
+  {id:120, cat:"khati", bn:"খেজুরের গুড় (পাটালি)",  en:"Date Palm Jaggery — Patali (100% Pure)",  price:450, old:500, unit:"কেজি", emoji:"🍯", bg:"#f3e2c7", tag:"১০০% খাঁটি"},
+  {id:121, cat:"khati", bn:"খেজুরের গুড় (ঝোলা)",    en:"Date Palm Jaggery — Jhola (100% Pure)",   price:400, old:450, unit:"কেজি", emoji:"🍯", bg:"#fdf3d8", tag:"১০০% খাঁটি"},
+  {id:122, cat:"khati", bn:"খেজুরের গুড় (দানাদার)", en:"Date Palm Jaggery — Danadar (100% Pure)", price:480, old:520, unit:"কেজি", emoji:"🍯", bg:"#fbe8cf", tag:"১০০% খাঁটি"},
+  {id:123, cat:"khati", bn:"মিষ্টি",                 en:"Sweets (Mishti)",                          price:400, old:450, unit:"কেজি", emoji:"🍮", bg:"#fdeef4", tag:"টাটকা"}
+];
+PURE_PRODUCTS = PURE_PRODUCTS.concat(FB_PURE_PRODUCTS, FB_MORE_PRODUCTS);
+/* মালিকের Facebook আইডির পুরনো পোস্ট থেকে পাওয়া নাশতা পণ্য — দাম নমুনা, অ্যাডমিন প্যানেল থেকে বদলানো যায় */
+var FB_SNACK_PRODUCTS = [
+  {id:110, cat:"nasta", bn:"চিপস",                  en:"Chips",                    price:20, old:0,  unit:"প্যাকেট", emoji:"🍟", bg:"#fdf0c0", tag:"জনপ্রিয়"},
+  {id:111, cat:"nasta", bn:"বিস্কুট",                en:"Biscuit",                  price:30, old:0,  unit:"প্যাকেট", emoji:"🍪", bg:"#f5eedd", tag:""},
+  {id:112, cat:"nasta", bn:"কেক",                   en:"Cake",                     price:30, old:0,  unit:"পিস",     emoji:"🍰", bg:"#fdeef4", tag:"টাটকা"},
+  {id:113, cat:"nasta", bn:"পাউরুটি",               en:"Bread",                    price:60, old:0,  unit:"প্যাকেট", emoji:"🍞", bg:"#fdf3d8", tag:"টাটকা"},
+  {id:114, cat:"nasta", bn:"চকলেট মাফিন",           en:"Chocolate Muffin",         price:40, old:0,  unit:"পিস",     emoji:"🧁", bg:"#efe3d8", tag:""},
+  {id:115, cat:"nasta", bn:"হাওয়াই ক্যান্ডি (ম্যাঙ্গো)", en:"Hawaii Candy (Mango)", price:30, old:0,  unit:"প্যাকেট", emoji:"🍬", bg:"#fdeeda", tag:""},
+  {id:116, cat:"nasta", bn:"মুখে NOW",              en:"Mukhe NOW",                price:20, old:0,  unit:"প্যাকেট", emoji:"🍭", bg:"#fdeef4", tag:""},
+  {id:117, cat:"nasta", bn:"কিটক্যাট চকলেট",        en:"KitKat Chocolate",         price:80, old:90, unit:"পিস",     emoji:"🍫", bg:"#fbe0da", tag:"জনপ্রিয়"},
+  {id:118, cat:"nasta", bn:"ডেইরি মিল্ক চকলেট",    en:"Dairy Milk Chocolate",     price:90, old:0,  unit:"পিস",     emoji:"🍫", bg:"#ece2f5", tag:"জনপ্রিয়"},
+  {id:119, cat:"nasta", bn:"পোলার আইসক্রিম",        en:"Polar Ice Cream",          price:50, old:0,  unit:"পিস",     emoji:"🍦", bg:"#e0f0fa", tag:""}
+];
+/* আগের সাধারণ মুদি পণ্যগুলো ফিরিয়ে আনা হয়েছে — ফাইনাল হলে অ্যাডমিন প্যানেল থেকে মুছে/বদলে নেওয়া যাবে।
+   দাম নমুনা, অ্যাডমিন প্যানেল থেকে বদলানো যায় */
+var SAMPLE_PRODUCTS = [
+  {id:1,  cat:"chal",  bn:"মিনিকেট চাল",        en:"Miniket Rice",          price:78,  old:85,  unit:"কেজি",   emoji:"🍚", bg:"#f5eedd", tag:"জনপ্রিয়"},
+  {id:2,  cat:"chal",  bn:"নাজিরশাইল চাল",       en:"Nazirshail Rice",       price:82,  old:0,   unit:"কেজি",   emoji:"🍚", bg:"#fdf3d8", tag:""},
+  {id:3,  cat:"chal",  bn:"মসুর ডাল",           en:"Red Lentils",           price:130, old:145, unit:"কেজি",   emoji:"🫘", bg:"#fbe0da", tag:""},
+  {id:4,  cat:"chal",  bn:"মুগ ডাল",            en:"Mung Dal",              price:160, old:0,   unit:"কেজি",   emoji:"🫘", bg:"#e6f2dc", tag:""},
+  {id:5,  cat:"chal",  bn:"আটা",                en:"Wheat Flour (Atta)",    price:55,  old:60,  unit:"কেজি",   emoji:"🌾", bg:"#fdf0c0", tag:""},
+  {id:6,  cat:"tel",   bn:"সয়াবিন তেল",         en:"Soybean Oil",           price:185, old:195, unit:"লিটার",  emoji:"🫒", bg:"#f7ecc8", tag:"জনপ্রিয়"},
+  {id:7,  cat:"tel",   bn:"হলুদ গুঁড়া",         en:"Turmeric Powder",       price:320, old:0,   unit:"কেজি",   emoji:"🟡", bg:"#fdf3d8", tag:""},
+  {id:8,  cat:"tel",   bn:"মরিচ গুঁড়া",         en:"Chilli Powder",         price:450, old:480, unit:"কেজি",   emoji:"🌶️", bg:"#fbe0da", tag:""},
+  {id:9,  cat:"tel",   bn:"ধনিয়া গুঁড়া",       en:"Coriander Powder",      price:380, old:0,   unit:"কেজি",   emoji:"🌿", bg:"#e6f2dc", tag:""},
+  {id:10, cat:"tel",   bn:"গরম মসলা",           en:"Garam Masala",          price:900, old:0,   unit:"কেজি",   emoji:"🧂", bg:"#efe3d8", tag:""},
+  {id:11, cat:"chini", bn:"চিনি",               en:"Sugar",                 price:125, old:135, unit:"কেজি",   emoji:"🍬", bg:"#fdeef4", tag:"জনপ্রিয়"},
+  {id:12, cat:"chini", bn:"খেজুরের গুড়",        en:"Date Palm Jaggery",     price:420, old:460, unit:"কেজি",   emoji:"🍯", bg:"#f3e2c7", tag:""},
+  {id:13, cat:"chini", bn:"লবণ",                en:"Salt",                  price:40,  old:0,   unit:"কেজি",   emoji:"🧂", bg:"#eef2f5", tag:""},
+  {id:14, cat:"chini", bn:"আখের গুড়",          en:"Sugarcane Jaggery",     price:180, old:200, unit:"কেজি",   emoji:"🍯", bg:"#fdf0c0", tag:""},
+  {id:15, cat:"dim",   bn:"ডিম",                en:"Eggs",                  price:150, old:160, unit:"ডজন",    emoji:"🥚", bg:"#fdf3d8", tag:"টাটকা"},
+  {id:16, cat:"dim",   bn:"গরুর দুধ",           en:"Cow's Milk",              price:90,  old:0,   unit:"লিটার",  emoji:"🥛", bg:"#eef6fb", tag:"টাটকা"},
+  {id:17, cat:"dim",   bn:"পাউডার দুধ",         en:"Powdered Milk",           price:850, old:900, unit:"কেজি",   emoji:"🥛", bg:"#f5eedd", tag:""},
+  {id:18, cat:"dim",   bn:"দই",                 en:"Yogurt (Doi)",          price:220, old:0,   unit:"কেজি",   emoji:"🍶", bg:"#fdeef4", tag:"টাটকা"},
+  {id:19, cat:"sobji", bn:"আলু",                en:"Potato",                price:45,  old:50,  unit:"কেজি",   emoji:"🥔", bg:"#f3e2c7", tag:"টাটকা"},
+  {id:20, cat:"sobji", bn:"পেঁয়াজ",             en:"Onion",                 price:70,  old:0,   unit:"কেজি",   emoji:"🧅", bg:"#fdeef4", tag:"টাটকা"},
+  {id:21, cat:"sobji", bn:"রসুন",               en:"Garlic",                price:220, old:240, unit:"কেজি",   emoji:"🧄", bg:"#f5eedd", tag:""},
+  {id:22, cat:"sobji", bn:"টমেটো",              en:"Tomato",                price:60,  old:0,   unit:"কেজি",   emoji:"🍅", bg:"#fbe0da", tag:"টাটকা"},
+  {id:23, cat:"sobji", bn:"কাঁচা মরিচ",         en:"Green Chilli",          price:120, old:0,   unit:"কেজি",   emoji:"🌶️", bg:"#e6f2dc", tag:"টাটকা"},
+  {id:24, cat:"fol",   bn:"কলা",                en:"Banana",                price:60,  old:0,   unit:"হালি",   emoji:"🍌", bg:"#fdf0c0", tag:"টাটকা"},
+  {id:25, cat:"fol",   bn:"আপেল",               en:"Apple",                 price:320, old:350, unit:"কেজি",   emoji:"🍎", bg:"#fbe0da", tag:""},
+  {id:26, cat:"fol",   bn:"কমলা",               en:"Orange",                price:280, old:0,   unit:"কেজি",   emoji:"🍊", bg:"#fdeeda", tag:""},
+  {id:27, cat:"fol",   bn:"পেঁপে",              en:"Papaya",                price:80,  old:0,   unit:"কেজি",   emoji:"🍈", bg:"#e6f2dc", tag:"টাটকা"},
+  {id:28, cat:"nasta", bn:"চানাচুর",            en:"Chanachur",             price:60,  old:0,   unit:"প্যাকেট", emoji:"🥨", bg:"#fdf0c0", tag:""},
+  {id:29, cat:"nasta", bn:"মুড়ি",              en:"Puffed Rice (Muri)",    price:70,  old:0,   unit:"কেজি",   emoji:"🍿", bg:"#f5eedd", tag:""},
+  {id:30, cat:"paniyo",bn:"চা পাতা",            en:"Tea Leaves",            price:550, old:600, unit:"কেজি",   emoji:"☕", bg:"#efe3d8", tag:"জনপ্রিয়"},
+  {id:31, cat:"paniyo",bn:"কফি",                en:"Coffee",                price:650, old:0,   unit:"প্যাকেট", emoji:"☕", bg:"#e8ded2", tag:""},
+  {id:32, cat:"paniyo",bn:"মিনারেল পানি",       en:"Mineral Water",         price:30,  old:0,   unit:"বোতল",   emoji:"💧", bg:"#e0f0fa", tag:""},
+  {id:107,cat:"khati", bn:"খেজুরের গুড়",        en:"Date Palm Jaggery (100% Pure)", price:420, old:460, unit:"কেজি", emoji:"🌴", bg:"#f3e2c7", tag:"১০০% খাঁটি"}
+];
+/* খাঁটি পণ্য সবার আগে, তারপর আগের সাধারণ মুদি পণ্য ও নাশতা — ফাইনাল হলে অ্যাডমিন প্যানেল থেকেই ডিলেট/অ্যাড করা যাবে */
+var DEFAULT_PRODUCTS = PURE_PRODUCTS.concat(SAMPLE_PRODUCTS, FB_SNACK_PRODUCTS);
+/* ================= store (admin-editable, saved on this device) ================= */
+var STORE_KEY = "oliullah_store_v1";
+/* PIN is kept only as a hash (device lock until Firebase/backend login is connected) */
+function hashPin(pin){
+  var h1=0xdeadbeef, h2=0x41c6ce57, str="oliullah-store:"+pin;
+  for(var i=0;i<str.length;i++){
+    var ch=str.charCodeAt(i);
+    h1=Math.imul(h1^ch,2654435761); h2=Math.imul(h2^ch,1597334677);
+  }
+  h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+  h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+  return (h2>>>0).toString(16).padStart(8,"0")+(h1>>>0).toString(16).padStart(8,"0");
+}
+var READ_KEY = "oliullah_notices_read_v1";
+function defaultStore(){
+  return {
+    pinHash: "", /* no default PIN ships in code: owner sets one on first admin open, kept only on that device */
+    settings: {
+      shopName: "OLIULLAH STORE",
+      location: "বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ",
+      whatsapp: "8801782167613",
+      call: "8801782167613",
+      bkash: "01782167613",
+      nagad: "01XXXXXXXXX",
+      deliveryInside: 80,
+      deliveryOutside: 150,
+      ownerGmail: "",
+      firebase: ""
+    },
+    pureSeeded: true,
+    fbPureSeeded: true,
+    fbSnackSeeded: true,
+    fbMoreSeeded: true,
+    gurDeduped: true,
+    samplesRestored: true,
+    ownerNumberSet: true,
+    products: JSON.parse(JSON.stringify(DEFAULT_PRODUCTS)),
+    notices: [{id:1, text:"🎉 স্বাগতম! ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেল এখন ঘরে বসেই অর্ডার করুন — পণ্য হাতে পেয়ে টাকা দিন।", img:"", time:Date.now()}],
+    trash: []
+  };
+}
+function cleanStr(v, max){ return typeof v==="string" ? v.slice(0, max||200) : ""; }
+function cleanNum(v, max){ var n=+v; return (isNaN(n)||n<0) ? 0 : Math.min(Math.round(n), max||1000000); }
+function cleanImg(v){
+  return (typeof v==="string" && /^data:image\/(png|jpe?g|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(v)) ? v : "";
+}
+function cleanProduct(x, idx){
+  if(!x || typeof x!=="object") return null;
+  var catOk = CATS.some(function(c){ return c.id===x.cat && c.id!=="all"; });
+  return {
+    id: cleanNum(x.id) || (idx+1),
+    cat: catOk ? x.cat : CATS[1].id,
+    bn: cleanStr(x.bn,120) || "পণ্য",
+    en: cleanStr(x.en,120),
+    price: cleanNum(x.price),
+    old: cleanNum(x.old),
+    unit: cleanStr(x.unit,30) || "পিস",
+    emoji: cleanStr(x.emoji,8) || "🧺",
+    bg: /^#[0-9a-fA-F]{3,8}$/.test(x.bg||"") ? x.bg : "#e3efe0",
+    tag: cleanStr(x.tag,40),
+    img: cleanImg(x.img),
+    hidden: !!x.hidden
+  };
+}
+function cleanNotice(x){
+  if(!x || typeof x!=="object") return null;
+  return { id: cleanNum(x.id) || Date.now(), text: cleanStr(x.text,2000),
+           img: cleanImg(x.img), time: cleanNum(x.time, 4102444800000) || Date.now() };
+}
+function cleanSettings(o, d){
+  if(!o || typeof o!=="object") return d;
+  return {
+    shopName: cleanStr(o.shopName,80) || d.shopName,
+    location: cleanStr(o.location,200) || d.location,
+    whatsapp: cleanStr(o.whatsapp,20).replace(/\D/g,""),
+    call: cleanStr(o.call,20).replace(/\D/g,""),
+    bkash: cleanStr(o.bkash,30),
+    nagad: cleanStr(o.nagad,30),
+    deliveryInside: o.deliveryInside===undefined ? d.deliveryInside : cleanNum(o.deliveryInside,100000),
+    deliveryOutside: o.deliveryOutside===undefined ? d.deliveryOutside : cleanNum(o.deliveryOutside,100000),
+    ownerGmail: cleanStr(o.ownerGmail,120),
+    firebase: cleanStr(o.firebase,4000)
+  };
+}
+function normalizeStore(o){
+  var d = defaultStore();
+  if(!o || typeof o!=="object") return d;
+  if(typeof o.pinHash==="string" && /^[0-9a-f]{16}$/.test(o.pinHash)) d.pinHash = o.pinHash;
+  else if(typeof o.pin==="string" && o.pin) d.pinHash = hashPin(o.pin);
+  d.settings = cleanSettings(o.settings, d.settings);
+  /* মালিকের নম্বর একবার সব জায়গায় বসিয়ে দেওয়া হয় (আগে সেভ করা দোকানেও) —
+     এরপর অ্যাডমিন প্যানেল থেকে বদলালে সেটাই থাকবে */
+  if(o.ownerNumberSet !== true){
+    d.settings.whatsapp = "8801782167613";
+    d.settings.call = "8801782167613";
+    d.settings.bkash = "01782167613";
+  }
+  d.ownerNumberSet = true;
+  if(Array.isArray(o.products))
+    d.products = o.products.map(cleanProduct).filter(Boolean);
+  /* পুরনো বানানের নাম ঠিক করে দেওয়া হয় (অ্যাডমিন নিজে বদলে থাকলে তা থাকে) */
+  d.products.forEach(function(x){
+    if(x.bn==="খেজুর গুড়" || x.bn==="খাঁটি খেজুর গুড়" || x.bn==="খাঁটি খেজুরের গুড়") x.bn = "খেজুরের গুড়";
+  });
+  /* আগে সেভ করা দোকানে খাঁটি পণ্যগুলো একবার যোগ করে দেওয়া হয় (অ্যাডমিন মুছলে আর ফিরবে না) */
+  if(o.pureSeeded !== true){
+    var have = {};
+    d.products.forEach(function(x){ have[x.id]=1; have["bn:"+x.bn]=1; });
+    var add = PURE_PRODUCTS.filter(function(x){ return !have[x.id] && !have["bn:"+x.bn]; })
+      .map(function(x){ return cleanProduct(JSON.parse(JSON.stringify(x)), 0); }).filter(Boolean);
+    d.products = add.concat(d.products);
+  }
+  d.pureSeeded = true;
+  /* আগে সেভ করা দোকানে Facebook থেকে পাওয়া খাঁটি পণ্যগুলো একবার যোগ করে দেওয়া হয় (অ্যাডমিন মুছলে আর ফিরবে না) */
+  if(o.fbPureSeeded !== true){
+    var haveId = {};
+    d.products.forEach(function(x){ haveId[x.id]=1; });
+    var fbAdd = FB_PURE_PRODUCTS.filter(function(x){ return !haveId[x.id]; })
+      .map(function(x){ return cleanProduct(JSON.parse(JSON.stringify(x)), 0); }).filter(Boolean);
+    var lastKhati = -1;
+    d.products.forEach(function(x,i){ if(x.cat==="khati") lastKhati = i; });
+    d.products.splice(lastKhati+1, 0, ...fbAdd);
+  }
+  d.fbPureSeeded = true;
+  /* আগে সেভ করা দোকানে Facebook-এর পুরনো পোস্টের নাশতা পণ্যগুলো একবার যোগ করে দেওয়া হয় (নাম মিললে ডুপ্লিকেট হয় না, অ্যাডমিন মুছলে আর ফিরবে না) */
+  if(o.fbSnackSeeded !== true){
+    var haveSnack = {};
+    d.products.forEach(function(x){ haveSnack[x.id]=1; haveSnack["bn:"+x.bn]=1; });
+    var snackAdd = FB_SNACK_PRODUCTS.filter(function(x){ return !haveSnack[x.id] && !haveSnack["bn:"+x.bn]; })
+      .map(function(x){ return cleanProduct(JSON.parse(JSON.stringify(x)), 0); }).filter(Boolean);
+    var lastNasta = -1;
+    d.products.forEach(function(x,i){ if(x.cat==="nasta") lastNasta = i; });
+    if(lastNasta >= 0) d.products.splice(lastNasta+1, 0, ...snackAdd);
+    else d.products = d.products.concat(snackAdd);
+  }
+  d.fbSnackSeeded = true;
+  /* আগে সেভ করা দোকানে গুড়ের তিন ধরন ও মিষ্টি একবার যোগ করে দেওয়া হয় (নাম মিললে ডুপ্লিকেট হয় না, অ্যাডমিন মুছলে আর ফিরবে না) */
+  if(o.fbMoreSeeded !== true){
+    var haveMore = {};
+    d.products.forEach(function(x){ haveMore[x.id]=1; haveMore["bn:"+x.bn]=1; });
+    var moreAdd = FB_MORE_PRODUCTS.filter(function(x){ return !haveMore[x.id] && !haveMore["bn:"+x.bn]; })
+      .map(function(x){ return cleanProduct(JSON.parse(JSON.stringify(x)), 0); }).filter(Boolean);
+    var lastKhati2 = -1;
+    d.products.forEach(function(x,i){ if(x.cat==="khati") lastKhati2 = i; });
+    if(lastKhati2 >= 0) d.products.splice(lastKhati2+1, 0, ...moreAdd);
+    else d.products = moreAdd.concat(d.products);
+  }
+  d.fbMoreSeeded = true;
+  d.gurDeduped = true;
+  /* আগের সাধারণ মুদি পণ্যগুলো (চাল-ডাল, তেল-মসলা, চিনি-লবণ, ডিম-দুধ, সবজি, ফল, পানীয় ইত্যাদি)
+     সেভ করা দোকানেও একবার ফিরিয়ে দেওয়া হয় — আগের ধাপে মুছে যাওয়া দোকানেও ফিরবে।
+     একবার ফেরার পর অ্যাডমিন প্যানেল থেকে মুছলে আর নিজে নিজে ফিরবে না। */
+  if(o.samplesRestored !== true){
+    var haveSample = {};
+    d.products.forEach(function(x){ haveSample[x.id]=1; haveSample[x.cat+"|"+x.bn]=1; });
+    var sampleAdd = SAMPLE_PRODUCTS.filter(function(x){ return !haveSample[x.id] && !haveSample[x.cat+"|"+x.bn]; })
+      .map(function(x){ return cleanProduct(JSON.parse(JSON.stringify(x)), 0); }).filter(Boolean);
+    d.products = d.products.concat(sampleAdd);
+  }
+  d.samplesRestored = true;
+  if(Array.isArray(o.notices))
+    d.notices = o.notices.map(cleanNotice).filter(Boolean);
+  if(Array.isArray(o.trash))
+    d.trash = o.trash.map(function(t){
+      if(!t || typeof t!=="object") return null;
+      var item = t.kind==="product" ? cleanProduct(t.item,0)
+               : t.kind==="notice"  ? cleanNotice(t.item) : null;
+      if(!item) return null;
+      return { kind:t.kind, item:item, at: cleanNum(t.at,4102444800000) || Date.now() };
+    }).filter(Boolean);
+  return d;
+}
+var store = (function(){
+  try{
+    var raw = localStorage.getItem(STORE_KEY);
+    if(raw){
+      var migrated = normalizeStore(JSON.parse(raw));
+      try{ localStorage.setItem(STORE_KEY, JSON.stringify(migrated)); }catch(e2){}
+      return migrated;
+    }
+  }catch(e){}
+  var d = defaultStore();
+  try{ localStorage.setItem(STORE_KEY, JSON.stringify(d)); }catch(e){}
+  return d;
+})();
+var products = store.products;
+function saveStore(){
+  store.products = products;
+  try{ localStorage.setItem(STORE_KEY, JSON.stringify(store)); }
+  catch(e){ toast(L("⚠️ সেভ হয়নি — ছবি বেশি বড় হতে পারে","⚠️ Could not save — the photo may be too large")); }
+}
+function waNumber(){ return String(store.settings.whatsapp||"").replace(/\D/g,""); }
+function deliveryCharge(area){
+  var v = area==="outside" ? +store.settings.deliveryOutside : +store.settings.deliveryInside;
+  return isNaN(v) ? 0 : v;
+}
+
+
+
+/* ================= language (বাংলা / English) ================= */
+var LANG_KEY = "oliullah_lang_v1";
+var lang = "bn";
+try{ if(localStorage.getItem(LANG_KEY)==="en") lang = "en"; }catch(e){}
+function L(b, e){ return lang==="en" ? e : b; }
+function catLabel(c){ return lang==="en" ? (c.en||c.bn) : c.bn; }
+function prodName(p){ return lang==="en" ? (p.en||p.bn) : p.bn; }
+function prodSub(p){ return lang==="en" ? (p.en ? p.bn : "") : (p.en||""); }
+var UNIT_EN = {"কেজি":"kg","গ্রাম":"g","লিটার":"litre","ডজন":"dozen","হালি":"hali (4 pcs)",
+  "পিস":"pc","প্যাকেট":"packet","বোতল":"bottle","জার":"jar","বাটি":"bowl"};
+function unitLabel(u){ return lang==="en" ? (UNIT_EN[u]||u) : u; }
+var TAG_EN = {"১০০% খাঁটি":"100% Pure","টাটকা":"Fresh","জনপ্রিয়":"Popular","অফার":"Offer"};
+function tagLabel(t){ return lang==="en" ? (TAG_EN[t]||t) : t; }
+function locLabel(){
+  var loc = store.settings.location||"";
+  if(lang==="en" && loc==="বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ")
+    return "Bishnandi Bazar, Araihazar, Narayanganj";
+  return loc;
+}
+var DEFAULT_NOTICE_BN = "🎉 স্বাগতম! ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেল এখন ঘরে বসেই অর্ডার করুন — পণ্য হাতে পেয়ে টাকা দিন।";
+function noticeText(x){
+  if(lang==="en" && x.text===DEFAULT_NOTICE_BN)
+    return "🎉 Welcome! Order 100% pure dates, date palm jaggery, honey and mustard oil from home — pay when you receive your products.";
+  return x.text||"";
+}
+/* static page text: Bengali -> English (dynamic parts use L() where they render) */
+var I18N = {
+"🛒 অনলাইন মুদি দোকান • Online Grocery":"🛒 Online Grocery Store",
+"🔍 খুঁজুন":"🔍 Search","🔎 খুঁজুন":"🔎 Search","🛒 ঝুড়ি":"🛒 Basket","০":"0","১":"1","২":"2","৩":"3",
+"দেখুন →":"View →","🛒 সব পণ্য":"🛒 All Products","↕️ সাজান":"↕️ Sort",
+"⭐ জনপ্রিয় আগে":"⭐ Popular first","💲 দাম: কম থেকে বেশি":"💲 Price: low to high",
+"💰 দাম: বেশি থেকে কম":"💰 Price: high to low",
+"📋 কীভাবে অর্ডার করবেন?":"📋 How to Order?",
+"মাত্র তিন ধাপে বাজার পৌঁছে যাবে আপনার দরজায়।":"Your bazaar reaches your door in just three steps.",
+"পণ্য ঝুড়িতে নিন":"Add products to your basket",
+"পছন্দের পণ্যে “🛍️ অর্ডার” বা “🛒➕ যোগ করুন” চাপুন। কেজি বা পিস — যেভাবে দরকার সেভাবেই পরিমাণ ঠিক করুন।":"Tap “🛍️ Order” or “🛒➕ Add” on the product you like. Set the quantity by kg or piece — however you need it.",
+"নাম-ঠিকানা দিন":"Give your name & address",
+"চেকআউটে নাম, মোবাইল নম্বর আর ঠিকানা লিখুন। অর্ডার হলেই ইনভয়েস নম্বর পেয়ে যাবেন।":"At checkout, write your name, mobile number and address. You will get an invoice number as soon as you order.",
+"পণ্য পেয়ে টাকা দিন":"Pay when you receive",
+"🔎 অর্ডার ট্র্যাক করুন":"🔎 Track Your Order",
+"অর্ডারের পর পাওয়া ইনভয়েস নম্বরটি লিখলেই অর্ডারের অবস্থা দেখতে পাবেন।":"Enter the invoice number you received after ordering to see your order status.",
+"প্রতিদিনের মুদি বাজার এখন অনলাইনে। ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেলসহ চাল-ডাল, সবজি-ফল — সঠিক ওজন, টাটকা পণ্য আর ন্যায্য দাম — এটাই আমাদের প্রতিশ্রুতি।":"Your daily grocery bazaar is now online. 100% pure dates, date palm jaggery, honey and mustard oil, plus rice & lentils and vegetables & fruit — correct weight, fresh products and fair prices — that is our promise.",
+"🕘 খোলা: প্রতিদিন সকাল ৯টা — রাত ১০টা":"🕘 Open: every day 9 AM — 10 PM",
+"📞 যোগাযোগ":"📞 Contact","নগদ":"Nagad","💵 ক্যাশ অন ডেলিভারি":"💵 Cash on Delivery",
+"🧾 অর্ডার ট্র্যাক করুন":"🧾 Track Your Order","📋 কীভাবে অর্ডার করবেন":"📋 How to Order",
+"👨‍💼 অ্যাডমিন":"👨‍💼 Admin","🛒 ঝুড়ি দেখুন":"🛒 View Basket","🛒 আপনার ঝুড়ি":"🛒 Your Basket",
+"🧾 অর্ডার সম্পন্ন করুন":"🧾 Complete Your Order","👤 আপনার নাম":"👤 Your Name",
+"অনুগ্রহ করে আপনার নাম লিখুন।":"Please write your name.",
+"📱 মোবাইল নম্বর":"📱 Mobile Number",
+"সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (01 দিয়ে শুরু)।":"Enter a correct 11-digit mobile number (starting with 01).",
+"🏠 পুরো ঠিকানা":"🏠 Full Address","ডেলিভারির জন্য পুরো ঠিকানা লিখুন।":"Write your full address for delivery.",
+"🚚 ডেলিভারি এলাকা":"🚚 Delivery Area","🏙️ ঢাকার ভিতরে":"🏙️ Inside Dhaka","🌾 ঢাকার বাইরে":"🌾 Outside Dhaka",
+"ডেলিভারি চার্জ ৳৮০":"Delivery charge ৳80","ডেলিভারি চার্জ ৳১৫০":"Delivery charge ৳150",
+"💳 পেমেন্টের মাধ্যম":"💳 Payment Method","পণ্য হাতে পেয়ে টাকা দিন":"Pay when you receive your products",
+"বিকাশ":"bKash","সেন্ড মানি:":"Send Money:","— TrxID দিন":"— enter TrxID",
+"নগদ (Nagad)":"Nagad","সেন্ড মানি করে TrxID দিন":"Send money and enter the TrxID",
+"টাকা পাঠানোর পর পাওয়া Transaction ID টি লিখুন।":"Write the Transaction ID you received after sending the money.",
+"✅ অর্ডার নিশ্চিত করুন":"✅ Confirm Order","🎉 অর্ডার সফল হয়েছে":"🎉 Order Successful",
+"WhatsApp-এ অর্ডার পাঠান":"Send Order on WhatsApp","⬇️ ইনভয়েস ডাউনলোড":"⬇️ Download Invoice",
+"🛍️ আরও বাজার করুন":"🛍️ Continue Shopping","🔔 দোকানের নোটিস":"🔔 Shop Notices",
+"👨‍💼 অ্যাডমিন প্যানেল":"👨‍💼 Admin Panel","অ্যাডমিন PIN দিন":"Enter Admin PIN",
+"শুধু দোকানের মালিকের জন্য।":"For the shop owner only.",
+"এটি এই ডিভাইসের লক মাত্র, আসল নিরাপত্তা নয় — Firebase/backend যুক্ত হলে Gmail লগইনই আসল নিরাপত্তা দেবে।":"This is only a lock on this device, not real security — once Firebase/backend is connected, Gmail login will provide the real security.",
+"🔓 ঢুকুন":"🔓 Enter","🔒 লক করুন":"🔒 Lock","📦 পণ্য":"📦 Products","📢 নোটিস":"📢 Notices",
+"⚙️ সেটিংস":"⚙️ Settings","♻️ ফিরিয়ে আনুন":"♻️ Restore","💾 ব্যাকআপ":"💾 Backup",
+"➕ নতুন পণ্য যোগ করুন":"➕ Add a New Product","🏷️ পণ্যের নাম (বাংলা) *":"🏷️ Product Name (Bengali) *",
+"🔤 নাম (English)":"🔤 Name (English)","🗂️ ক্যাটাগরি":"🗂️ Category","⚖️ একক (Unit)":"⚖️ Unit",
+"💰 দাম (টাকা) *":"💰 Price (Taka) *","🏷️ আগের দাম (ছাড় থাকলে)":"🏷️ Old Price (if discounted)",
+"⭐ ব্যাজ লেখা (ঐচ্ছিক)":"⭐ Badge Text (optional)","😊 আইকন (ছবি না থাকলে)":"😊 Icon (if no photo)",
+"📷 পণ্যের ছবি (মোবাইল থেকে তুলুন/বাছুন)":"📷 Product Photo (take/choose from mobile)",
+"🗑️ ছবি সরান":"🗑️ Remove Photo","➕ পণ্য যোগ করুন":"➕ Add Product","✖️ বাতিল":"✖️ Cancel",
+"📦 সব পণ্য":"📦 All Products","📢 নতুন নোটিস দিন":"📢 Post a New Notice",
+"নোটিস দিলে কাস্টমারের 🔔 বেলে লাল সংখ্যা দেখাবে। অফার, ছুটি, নতুন পণ্য — সব জানাতে পারবেন।":"When you post a notice, customers will see a red number on the 🔔 bell. Offers, holidays, new products — let them know everything.",
+"✍️ নোটিসের লেখা *":"✍️ Notice Text *","📷 ছবি (ঐচ্ছিক)":"📷 Photo (optional)",
+"📢 নোটিস প্রকাশ করুন":"📢 Publish Notice","🔔 প্রকাশিত নোটিস":"🔔 Published Notices",
+"⚙️ দোকানের সেটিংস":"⚙️ Shop Settings","🏪 দোকানের নাম":"🏪 Shop Name","📍 লোকেশন":"📍 Location",
+"WhatsApp নম্বর (দেশের কোডসহ)":"WhatsApp Number (with country code)",
+"📞 কল নম্বর (দেশের কোডসহ)":"📞 Call Number (with country code)",
+"বিকাশ নম্বর (সেন্ড মানি)":"bKash Number (Send Money)","নগদ নম্বর (সেন্ড মানি)":"Nagad Number (Send Money)",
+"🚚 ডেলিভারি চার্জ — ঢাকার ভিতরে (টাকা)":"🚚 Delivery Charge — Inside Dhaka (Taka)",
+"📦 ডেলিভারি চার্জ — ঢাকার বাইরে (টাকা)":"📦 Delivery Charge — Outside Dhaka (Taka)",
+"📧 মালিকের Gmail (পরে backend লগইনের জন্য)":"📧 Owner's Gmail (for backend login later)",
+"☁️ Firebase Config (পরে backend যুক্ত করার জন্য — এখন খালি রাখলেও চলবে)":"☁️ Firebase Config (to connect the backend later — can stay empty for now)",
+"💾 সেটিংস সেভ করুন":"💾 Save Settings","🔐 অ্যাডমিন PIN বদলান":"🔐 Change Admin PIN",
+"🔑 নতুন PIN (৪–৮ সংখ্যা)":"🔑 New PIN (4–8 digits)","🔑 আবার লিখুন":"🔑 Type it again",
+"🔐 PIN বদলান":"🔐 Change PIN","♻️ ফিরিয়ে আনুন (মুছে ফেলা জিনিস)":"♻️ Restore (deleted items)",
+"ভুল করে মুছে ফেললে এখান থেকে ফিরিয়ে আনতে পারবেন।":"If you delete something by mistake, you can restore it from here.",
+"সব পণ্য, নোটিস আর সেটিংস এক ফাইলে ডাউনলোড করে রাখুন। মোবাইল বদলালে বা ডেটা মুছে গেলে ওই ফাইল থেকেই সব ফিরিয়ে আনা যাবে। ফাইলটি নিজের কাছে নিরাপদে রাখুন।":"Download all products, notices and settings in one file and keep it. If you change your mobile or data is lost, everything can be restored from that file. Keep the file safe with you.",
+"⬇️ ব্যাকআপ ডাউনলোড":"⬇️ Download Backup","⬆️ ব্যাকআপ ফিরিয়ে আনুন":"⬆️ Restore Backup",
+"⚠️ সব রিসেট করুন":"⚠️ Reset Everything",
+"সব পণ্য, নোটিস, সেটিংস মুছে প্রথম অবস্থায় ফিরে যাবে। PIN-ও মুছে যাবে — পরে আবার নতুন PIN বসাতে হবে।":"All products, notices and settings will be deleted and restored to the original state. The PIN will also be deleted — you will need to set a new PIN afterwards.",
+"🗑️ সব রিসেট করুন":"🗑️ Reset Everything","✅ হ্যাঁ, নিশ্চিত":"✅ Yes, confirm","✖️ না, থাক":"✖️ No, keep it",
+/* attributes: placeholder / aria-label / title / alt */
+"ক্লিক করলে উপরে যাবেন":"Click to go to the top",
+"🔍 চাল, ডিম, খেজুরের গুড়…":"🔍 Rice, eggs, date palm jaggery…",
+"পণ্য খুঁজুন":"Search products","নোটিস দেখুন":"View notices","পণ্যের ক্যাটাগরি":"Product categories",
+"দাম অনুযায়ী সাজান":"Sort by price",
+"🧾 ইনভয়েস নম্বর লিখুন (যেমন: OS-XXXXXX)":"🧾 Enter invoice number (e.g. OS-XXXXXX)",
+"ইনভয়েস নম্বর":"Invoice number","আপনার ঝুড়ি":"Your basket","বন্ধ করুন":"Close","চেকআউট":"Checkout",
+"যেমন: মোঃ রহিম উদ্দিন":"e.g. Md. Rahim Uddin","বাসা/হোল্ডিং, রোড, এলাকা, জেলা":"House/holding, road, area, district",
+"ঢাকার ভিতরে, ডেলিভারি চার্জ ৮০ টাকা":"Inside Dhaka, delivery charge 80 taka",
+"ঢাকার বাইরে, ডেলিভারি চার্জ ১৫০ টাকা":"Outside Dhaka, delivery charge 150 taka",
+"ক্যাশ অন ডেলিভারি":"Cash on Delivery","বিকাশে সেন্ড মানি":"Send money via bKash",
+"নগদে সেন্ড মানি":"Send money via Nagad","যেমন: 9HX7K2LMNP":"e.g. 9HX7K2LMNP",
+"অর্ডার সফল":"Order successful","নোটিস":"Notices","অ্যাডমিন প্যানেল":"Admin Panel",
+"অ্যাডমিন PIN":"Admin PIN","অ্যাডমিন মেনু":"Admin menu",
+"যেমন: খেজুরের গুড় (পাটালি)":"e.g. Date Palm Jaggery (Patali)",
+"যেমন: Date Palm Jaggery":"e.g. Date Palm Jaggery","যেমন: ৪৫০":"e.g. 450",
+"না থাকলে খালি রাখুন":"Leave empty if none","যেমন: টাটকা / জনপ্রিয় / অফার":"e.g. Fresh / Popular / Offer",
+"পণ্যের ছবির প্রিভিউ":"Product photo preview",
+"যেমন: 🎉 আজ থেকে খেজুরের গুড়ে ৫% ছাড়!":"e.g. 🎉 5% off date palm jaggery from today!",
+"নোটিসের ছবির প্রিভিউ":"Notice photo preview","নিশ্চিত করুন":"Confirm"
+};
+var I18N_REV = {};
+Object.keys(I18N).forEach(function(k){ if(!(I18N[k] in I18N_REV)) I18N_REV[I18N[k]] = k; });
+/* blocks with inline markup are swapped as a whole */
+var I18N_BLOCKS = [
+ {sel:".hero h1",
+  bn:"বাজারের সদাই এখন <em>ঘরে বসেই</em> 🛍️",
+  en:"Your daily bazaar, now <em>from home</em> 🛍️"},
+ {sel:".hero p",
+  bn:"🌴 খেজুর ও খেজুরের গুড়, 🍯 মধু, 🫒 সরিষার তেল, 🌱 চিয়া সিড আর 🥜 হানি নাট — <b>১০০% খাঁটি</b> পণ্যসহ চাল-ডাল থেকে সবজি-ফল, প্রতিদিনের সব মুদি পণ্য সঠিক ওজন আর ন্যায্য দামে। অর্ডার করুন, পণ্য হাতে পেয়ে টাকা দিন।",
+  en:"🌴 Dates &amp; date palm jaggery, 🍯 honey, 🫒 mustard oil, 🌱 chia seeds and 🥜 honey nuts — <b>100% pure</b> products plus rice &amp; lentils, vegetables &amp; fruit and all daily groceries at correct weight and fair prices. Order now, pay when you receive your products."},
+ {sel:"#pureBanner span",
+  bn:"🌴 খেজুরের গুড় &nbsp;•&nbsp; 🍯 মধু &nbsp;•&nbsp; 🫒 সরিষার তেল &nbsp;•&nbsp; 🌱 চিয়া সিড &nbsp;•&nbsp; 🥜 হানি নাট — সবই ১০০% খাঁটি ✅",
+  en:"🌴 Date Palm Jaggery &nbsp;•&nbsp; 🍯 Honey &nbsp;•&nbsp; 🫒 Mustard Oil &nbsp;•&nbsp; 🌱 Chia Seeds &nbsp;•&nbsp; 🥜 Honey Nuts — all 100% pure ✅"},
+ {sel:".steps .step:nth-child(3) p",
+  bn:"💵 ক্যাশ অন ডেলিভারিতে পণ্য হাতে পেয়ে টাকা দিন, অথবা <span class=\"paybadge bkash\">🕊️ bKash</span> / <span class=\"paybadge nagad\">নগদ</span>-এ আগেই পাঠিয়ে দিন।",
+  en:"💵 Pay cash on delivery when you receive your products, or send in advance via <span class=\"paybadge bkash\">🕊️ bKash</span> / <span class=\"paybadge nagad\">Nagad</span>."},
+ {sel:"#successModal .sbody > p",
+  bn:"ধন্যবাদ! আপনার অর্ডারটি গ্রহণ করা হয়েছে।<br>নিচের <b>ইনভয়েস নম্বরটি</b> সংরক্ষণ করুন — এটি দিয়েই অর্ডার ট্র্যাক করতে পারবেন।",
+  en:"Thank you! Your order has been received.<br>Save the <b>invoice number</b> below — you can track your order with it."},
+ {sel:".admnote > span",
+  bn:"💾 সব পরিবর্তন <b>এই ডিভাইসে</b> সেভ হচ্ছে — সঙ্গে সঙ্গে ওয়েবসাইটে দেখা যাবে। Firebase/backend যুক্ত হলে সব ডিভাইসে একসঙ্গে আপডেট হবে।",
+  en:"💾 All changes are saved <b>on this device</b> — they show on the website right away. Once Firebase/backend is connected, every device will update together."},
+ {sel:"#payOpts .opt:nth-child(2) b",
+  bn:"<span class=\"paybadge bkash\">🕊️ bKash</span> বিকাশ",
+  en:"<span class=\"paybadge bkash\">🕊️ bKash</span>"},
+ {sel:"#payOpts .opt:nth-child(3) b",
+  bn:"<span class=\"paybadge nagad\">নগদ</span> নগদ (Nagad)",
+  en:"<span class=\"paybadge nagad\">Nagad</span>"}
+];
+var I18N_SKIP = "#grid,#cats,#drawerBody,#drawerFoot,#checkoutSummary,#payBoxText,#invoiceBox,"+
+  "#trackResult,#noticeList,#admProductList,#admNoticeList,#admTrashList,#emojiPick,#pfCat,"+
+  "#foundText,#gridTitle,#floatText,#floatTotal,#cartCount,#bellCount,#copyName,#copyDel,"+
+  "#areaInTxt,#areaOutTxt,#waLink,#callLink,#shopName,#footBrand,#pinTitle,#pinHint,#pinUnlock,"+
+  "#pfTitle,#pfSave,#tabProdCount,#admProdCount,#tabTrashCount,#confirmText,#toast,#langBtn,script,style";
+var appliedLang = "bn";
+function applyStaticLang(){
+  if(lang===appliedLang) return;
+  var dict = lang==="en" ? I18N : I18N_REV;
+  I18N_BLOCKS.forEach(function(b){
+    var el = document.querySelector(b.sel);
+    if(el) el.innerHTML = lang==="en" ? b.en : b.bn;
+  });
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  var nodes = [];
+  while(walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function(n){
+    var p = n.parentElement;
+    if(!p || p.closest(I18N_SKIP)) return;
+    var t = n.nodeValue, key = t.trim();
+    if(key && dict[key]!==undefined)
+      n.nodeValue = t.replace(key, dict[key]);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[placeholder],[aria-label],[title],[alt]"), function(el){
+    if(el.parentElement && el.parentElement.closest(I18N_SKIP)) return;
+    ["placeholder","aria-label","title","alt"].forEach(function(a){
+      var v = el.getAttribute(a);
+      if(v && dict[v.trim()]!==undefined) el.setAttribute(a, dict[v.trim()]);
+    });
+  });
+  appliedLang = lang;
+}
+function applyLang(){
+  document.documentElement.lang = lang;
+  var btn = $("langBtn");
+  btn.textContent = lang==="en" ? "🌐 বাংলা" : "🌐 EN";
+  btn.setAttribute("aria-label", lang==="en" ? "বাংলায় দেখুন / Switch to Bengali" : "Switch to English / ইংরেজিতে দেখুন");
+  var meta = document.querySelector('meta[name="description"]');
+  if(meta) meta.setAttribute("content", L(
+    "OLIULLAH STORE, বিশনন্দী বাজার, আড়াইহাজার, নারায়ণগঞ্জ — ১০০% খাঁটি খেজুর, খেজুরের গুড়, মধু ও সরিষার তেলসহ চাল-ডাল, তেল-মসলা, ডিম-দুধ, সবজি, ফল ও প্রতিদিনের সব মুদি পণ্য ঘরে বসে অর্ডার করুন। সারা দেশে ক্যাশ অন ডেলিভারি।",
+    "OLIULLAH STORE, Bishnandi Bazar, Araihazar, Narayanganj — order 100% pure dates, date palm jaggery, honey and mustard oil, plus rice & lentils, oil & spices, eggs & milk, vegetables, fruit and all daily groceries from home. Cash on delivery nationwide."));
+  applyStaticLang();
+  fillCatSelect();
+  applySettings();
+  renderCats();
+  renderGrid();
+  renderCart();
+  renderBell();
+  if(typeof adminUnlocked!=="undefined" && adminUnlocked) renderAdminLists();
+}
+$("langBtn").addEventListener("click", function(){
+  lang = lang==="en" ? "bn" : "en";
+  try{ localStorage.setItem(LANG_KEY, lang); }catch(e){}
+  applyLang();
+  toast(lang==="en" ? "🌐 Language: English" : "🌐 ভাষা: বাংলা");
+});
+
+/* ================= helpers ================= */
+var BN_DIGITS = "০১২৩৪৫৬৭৮৯";
+function bn(n){ if(lang==="en") return String(n); return String(n).replace(/[0-9]/g, function(d){ return BN_DIGITS[+d]; }); }
+function taka(n){ return "৳" + bn(n.toLocaleString("en-IN")); }
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function catName(id){ for(var i=0;i<CATS.length;i++) if(CATS[i].id===id) return CATS[i]; return CATS[0]; }
+function product(id){ for(var i=0;i<products.length;i++) if(products[i].id===id) return products[i]; return null; }
+var toastTimer = null;
+function toast(msg){
+  var t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+}
+
+/* ================= state ================= */
+var state = { cat:"all", query:"", sort:"pop" };
+var cart = {};
+var orders = {};
+var lastInvoice = null;
+
+/* ================= categories ================= */
+function renderCats(){
+  $("cats").innerHTML = CATS.map(function(c){
+    return '<button type="button" class="catbtn'+(state.cat===c.id?" on":"")+'" data-cat="'+c.id+'">'+c.emoji+" "+esc(catLabel(c))+"</button>";
+  }).join("");
+}
+$("cats").addEventListener("click", function(e){
+  var b = e.target.closest("[data-cat]"); if(!b) return;
+  state.cat = b.getAttribute("data-cat"); renderCats(); renderGrid();
+});
+/* logo + signboard stays pinned at the top via CSS position:sticky only —
+   no scroll listener, so nothing reflows or stutters while scrolling */
+$("pureBanner").addEventListener("click", function(){
+  state.cat = "khati"; state.query = ""; $("searchInput").value = "";
+  renderCats(); renderGrid();
+  $("grid").scrollIntoView({behavior:"smooth", block:"start"});
+});
+/* blink only the order buttons actually on screen — the rest stay still,
+   so scrolling never pays for dozens of running animations */
+var blinkIO = ("IntersectionObserver" in window) ? new IntersectionObserver(function(entries){
+  entries.forEach(function(en){ en.target.classList.toggle("blinking", en.isIntersecting); });
+},{rootMargin:"80px"}) : null;
+function observeBlink(){
+  var btns = document.querySelectorAll(".orderbtn");
+  if(!blinkIO){ btns.forEach(function(b){ b.classList.add("blinking"); }); return; }
+  blinkIO.disconnect();
+  btns.forEach(function(b){ blinkIO.observe(b); });
+}
+/* ================= product grid ================= */
+function visibleProducts(){
+  var q = state.query.trim().toLowerCase();
+  var list = products.filter(function(p){
+    if(p.hidden) return false;
+    if(state.cat!=="all" && p.cat!==state.cat) return false;
+    if(q && (p.bn+" "+p.en).toLowerCase().indexOf(q)===-1) return false;
+    return true;
+  });
+  if(state.sort==="low")  list.sort(function(a,b){ return a.price-b.price; });
+  if(state.sort==="high") list.sort(function(a,b){ return b.price-a.price; });
+  return list;
+}
+function renderGrid(){
+  var list = visibleProducts();
+  var c = catName(state.cat);
+  $("gridTitle").textContent = c.emoji+" "+(state.query ? L("“"+state.query+"” এর ফলাফল","Results for “"+state.query+"”") : catLabel(c));
+  $("foundText").textContent = L("মোট "+bn(list.length)+"টি পণ্য", bn(list.length)+(list.length===1?" product":" products")+" in total");
+  if(!list.length){
+    if(blinkIO) blinkIO.disconnect();
+    $("grid").innerHTML = '<div class="empty"><span class="big">🔍</span>'+L("দুঃখিত, এই নামে কোনো পণ্য পাওয়া যায়নি।<br>অন্য নামে খুঁজে দেখুন।","Sorry, no product found with this name.<br>Try searching with another name.")+'</div>';
+    return;
+  }
+  $("grid").innerHTML = list.map(function(p){
+    var qty = cart[p.id]||0;
+    var badge = "";
+    if(p.tag){
+      var pure = p.cat==="khati" || p.tag.indexOf("খাঁটি")!==-1;
+      badge = '<span class="badge '+(pure?"pure":"fresh")+'">'+(pure?"✅ ":"")+esc(tagLabel(p.tag))+'</span>';
+    } else if(p.old>p.price){
+      var off = Math.round((p.old-p.price)/p.old*100);
+      badge = '<span class="badge">🏷️ '+bn(off)+L("% ছাড়","% off")+'</span>';
+    }
+    var second = qty===0
+      ? '<button type="button" class="addbtn" data-add="'+p.id+'">'+L("🛒➕ যোগ করুন","🛒➕ Add")+'</button>'
+      : '<div class="stepper"><button type="button" data-dec="'+p.id+'" aria-label="'+L("কমান","Decrease")+'">−</button>'
+        +'<span class="q">🧺 '+bn(qty)+' '+esc(unitLabel(p.unit))+'</span>'
+        +'<button type="button" data-inc="'+p.id+'" aria-label="'+L("বাড়ান","Increase")+'">+</button></div>';
+    var action = '<div class="cardacts">'
+      + '<button type="button" class="orderbtn" data-order="'+p.id+'">'+L("🛍️ অর্ডার","🛍️ Order")+'</button>'
+      + second + '</div>';
+    return '<article class="card">'
+      + '<div class="thumb" style="background-color:'+(p.bg||"#e3efe0")+'">'+badge
+      + (p.img ? '<img src="'+esc(p.img)+'" alt="'+esc(prodName(p))+'" loading="lazy" decoding="async">' : '<span aria-hidden="true">'+esc(p.emoji||"🧺")+'</span>')
+      + '</div>'
+      + '<div class="cbody">'
+      +   '<span class="cat">'+catName(p.cat).emoji+" "+esc(catLabel(catName(p.cat)))+'</span>'
+      +   '<h3>'+esc(prodName(p))+'</h3><span class="en">'+esc(prodSub(p))+'</span>'
+      +   '<div class="pricerow"><span class="price bn">'+taka(p.price)+' <small>/ '+esc(unitLabel(p.unit))+'</small></span>'
+      +   (p.old>p.price ? '<span class="old bn">'+taka(p.old)+'</span>' : '')
+      +   '</div>' + action
+      + '</div></article>';
+  }).join("");
+  observeBlink();
+}
+$("grid").addEventListener("click", function(e){
+  var ord = e.target.closest("[data-order]"), add = e.target.closest("[data-add]"), inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]");
+  if(ord){ var o=+ord.getAttribute("data-order"); if(!cart[o]) setQty(o,1); openCheckout(); }
+  else if(add){ var a=+add.getAttribute("data-add"); setQty(a,(cart[a]||0)+1,true); }
+  else if(inc){ var i=+inc.getAttribute("data-inc"); setQty(i,(cart[i]||0)+1); }
+  else if(dec){ var d=+dec.getAttribute("data-dec"); setQty(d,(cart[d]||0)-1); }
+});
+$("sortSel").addEventListener("change", function(){ state.sort = this.value; renderGrid(); });
+$("searchForm").addEventListener("submit", function(e){
+  e.preventDefault(); state.query = $("searchInput").value; renderGrid();
+  $("grid").scrollIntoView({behavior:"smooth", block:"start"});
+});
+var searchTimer = null;
+$("searchInput").addEventListener("input", function(){
+  var v = this.value;
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(function(){ state.query = v; renderGrid(); }, 120);
+},{passive:true});
+
+/* ================= cart ================= */
+function cartItems(){
+  return Object.keys(cart).filter(function(id){ return cart[id]>0; })
+    .map(function(id){ return {p:product(+id), qty:cart[id]}; });
+}
+function cartCount(){ return cartItems().reduce(function(s,i){ return s+i.qty; },0); }
+function cartSubtotal(){ return cartItems().reduce(function(s,i){ return s+i.p.price*i.qty; },0); }
+function setQty(id, qty, announce){
+  if(qty<=0) delete cart[id]; else cart[id]=qty;
+  renderGrid(); renderCart();
+  if(announce && qty>0) toast(L("🧺 "+product(id).bn+" ঝুড়িতে যোগ হয়েছে","🧺 "+prodName(product(id))+" added to your basket"));
+}
+function renderCart(){
+  var n = cartCount(), sub = cartSubtotal();
+  $("cartCount").textContent = bn(n);
+  var fb = $("floatBar");
+  if(n>0){ fb.classList.add("show");
+    $("floatText").textContent = L("🛒 ঝুড়িতে "+bn(n)+"টি পণ্য — দেখুন","🛒 "+bn(n)+(n===1?" product":" products")+" in basket — view");
+    $("floatTotal").textContent = taka(sub);
+  } else fb.classList.remove("show");
+
+  var items = cartItems();
+  if(!items.length){
+    $("drawerBody").innerHTML = '<div class="cartempty"><span class="big">🧺</span>'+L("আপনার ঝুড়ি খালি।<br>পছন্দের পণ্য ঝুড়িতে নিন।","Your basket is empty.<br>Add the products you like.")+'</div>';
+    $("drawerFoot").innerHTML = "";
+    return;
+  }
+  $("drawerBody").innerHTML = items.map(function(i){
+    return '<div class="citem">'
+      + '<div class="th" style="background:'+(i.p.bg||"#e3efe0")+'">'
+      + (i.p.img ? '<img src="'+esc(i.p.img)+'" alt="'+esc(prodName(i.p))+'" loading="lazy" decoding="async">' : esc(i.p.emoji||"🧺")) + '</div>'
+      + '<div style="flex:1;min-width:0"><h4>'+esc(prodName(i.p))+'</h4>'
+      + '<span class="u bn">'+taka(i.p.price)+' / '+esc(unitLabel(i.p.unit))+'</span>'
+      + '<div class="row"><span class="mini"><button type="button" data-cdec="'+i.p.id+'" aria-label="'+L("কমান","Decrease")+'">−</button>'
+      + '<span class="q">'+bn(i.qty)+'</span>'
+      + '<button type="button" data-cinc="'+i.p.id+'" aria-label="'+L("বাড়ান","Increase")+'">+</button></span>'
+      + '<span class="amt bn">'+taka(i.p.price*i.qty)+'</span></div>'
+      + '<button type="button" class="del" data-cdel="'+i.p.id+'">'+L("🗑️ মুছে ফেলুন","🗑️ Remove")+'</button>'
+      + '</div></div>';
+  }).join("");
+  $("drawerFoot").innerHTML =
+      '<div class="totrow"><span>'+L("🧺 পণ্যের মোট","🧺 Products total")+'</span><b class="bn">'+taka(sub)+'</b></div>'
+    + '<div class="totrow"><span>'+L("🚚 ডেলিভারি চার্জ","🚚 Delivery charge")+'</span><span>'+L("চেকআউটে যোগ হবে","Added at checkout")+'</span></div>'
+    + '<button class="btn terra" type="button" id="goCheckout">'+L("🧾 চেকআউট করুন →","🧾 Checkout →")+'</button>';
+  $("goCheckout").addEventListener("click", openCheckout);
+}
+$("drawerBody").addEventListener("click", function(e){
+  var inc=e.target.closest("[data-cinc]"), dec=e.target.closest("[data-cdec]"), del=e.target.closest("[data-cdel]");
+  if(inc){ var i=+inc.getAttribute("data-cinc"); setQty(i,(cart[i]||0)+1); }
+  else if(dec){ var d=+dec.getAttribute("data-cdec"); setQty(d,(cart[d]||0)-1); }
+  else if(del){ setQty(+del.getAttribute("data-cdel"),0); toast(L("🗑️ পণ্যটি ঝুড়ি থেকে সরানো হয়েছে","🗑️ Product removed from your basket")); }
+});
+function openDrawer(){ $("drawer").classList.add("show"); $("overlay").classList.add("show"); }
+function closeDrawer(){ $("drawer").classList.remove("show"); $("overlay").classList.remove("show"); }
+$("cartBtn").addEventListener("click", openDrawer);
+$("floatBar").addEventListener("click", openDrawer);
+$("drawerClose").addEventListener("click", closeDrawer);
+$("overlay").addEventListener("click", closeDrawer);
+
+/* ================= checkout ================= */
+function selected(name){
+  var el = document.querySelector('input[name="'+name+'"]:checked');
+  return el ? el.value : "";
+}
+function markSelected(containerId){
+  var box = $(containerId);
+  Array.prototype.forEach.call(box.querySelectorAll(".opt"), function(o){
+    o.classList.toggle("sel", o.querySelector("input").checked);
+  });
+}
+function renderCheckoutSummary(){
+  var sub = cartSubtotal(), del = deliveryCharge(selected("area"));
+  $("checkoutSummary").innerHTML =
+      '<div class="totrow"><span>'+L("🧺 পণ্যের মোট ("+bn(cartCount())+"টি)","🧺 Products total ("+bn(cartCount())+")")+'</span><b class="bn">'+taka(sub)+'</b></div>'
+    + '<div class="totrow"><span>'+L("🚚 ডেলিভারি চার্জ ("+(selected("area")==="inside"?"ঢাকার ভিতরে":"ঢাকার বাইরে")+")","🚚 Delivery charge ("+(selected("area")==="inside"?"Inside Dhaka":"Outside Dhaka")+")")+'</span><b class="bn">'+taka(del)+'</b></div>'
+    + '<div class="totrow grand"><span>'+L("💰 সর্বমোট","💰 Grand total")+'</span><span class="bn">'+taka(sub+del)+'</span></div>';
+}
+function renderPayBox(){
+  var pay = selected("pay"), box = $("payBox");
+  if(pay==="cod"){ box.classList.remove("show"); return; }
+  var name = pay==="bkash" ? '<span class="paybadge bkash">🕊️ bKash</span>'+L(" বিকাশ","")
+                           : '<span class="paybadge nagad">'+L("নগদ","Nagad")+'</span>'+L(" নগদ (Nagad)","");
+  var total = cartSubtotal() + deliveryCharge(selected("area"));
+  $("payBoxText").innerHTML = L("<b>"+name+"</b> নম্বরে <b>সেন্ড মানি</b> করুন:<br>",
+                                "<b>"+name+"</b> — send money to this number:<br>")
+    + '<span class="num">'+esc(bn(pay==="bkash" ? store.settings.bkash : store.settings.nagad))+'</span><br>'
+    + L("💰 পাঠানোর পরিমাণ: ","💰 Amount to send: ")+"<b class='bn'>"+taka(total)+"</b><br>"
+    + L("টাকা পাঠানোর পর SMS-এ পাওয়া <b>Transaction ID</b> টি নিচে লিখুন।",
+        "After sending, write the <b>Transaction ID</b> from the SMS below.");
+  box.classList.add("show");
+}
+function refreshCheckout(){ markSelected("areaOpts"); markSelected("payOpts"); renderCheckoutSummary(); renderPayBox(); }
+$("areaOpts").addEventListener("change", refreshCheckout);
+$("payOpts").addEventListener("change", refreshCheckout);
+
+function openCheckout(){
+  if(!cartCount()){ toast(L("🧺 ঝুড়ি খালি — আগে পণ্য নিন","🧺 Your basket is empty — add a product first")); return; }
+  closeDrawer(); refreshCheckout();
+  $("checkoutModal").classList.add("show");
+  $("checkoutModal").scrollTop = 0;
+  var sheet = $("checkoutModal").querySelector(".sheet");
+  if(sheet) sheet.scrollIntoView({behavior:"smooth", block:"start"});
+}
+document.addEventListener("click", function(e){
+  var c = e.target.closest("[data-close]");
+  if(c) $(c.getAttribute("data-close")).classList.remove("show");
+});
+["checkoutModal","successModal","noticeModal","adminModal","confirmModal"].forEach(function(id){
+  $(id).addEventListener("click", function(e){ if(e.target===this) this.classList.remove("show"); });
+});
+
+function fieldBad(id, bad){ $(id).classList.toggle("bad", bad); return !bad; }
+function makeInvoiceNo(){
+  var d = new Date();
+  var stamp = String(d.getFullYear()).slice(2)
+    + String(d.getMonth()+1).padStart(2,"0") + String(d.getDate()).padStart(2,"0");
+  var rand = Math.floor(1000 + Math.random()*9000);
+  return "OS-" + stamp + "-" + rand;
+}
+function payLabel(pay){
+  if(pay==="bkash") return L("🕊️ বিকাশ (bKash)","🕊️ bKash");
+  if(pay==="nagad") return L("🟠 নগদ (Nagad)","🟠 Nagad");
+  return L("💵 ক্যাশ অন ডেলিভারি","💵 Cash on Delivery");
+}
+var WA_LOGO = '<svg class="walogo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="bubble" d="M16 2.8A13.2 13.2 0 0 0 4.9 22.4L3 29l6.8-1.8A13.2 13.2 0 1 0 16 2.8z"/><path class="phone" d="M11.3 8.2c.3-.7 1.2-1 1.9-.5l1.8 1.5c.5.4.6 1.1.3 1.7l-.9 1.4c1 2 2.7 3.7 4.7 4.7l1.4-.9c.6-.3 1.3-.2 1.7.3l1.5 1.8c.5.6.2 1.6-.5 1.9-6.2 2.5-14.4-5.7-11.9-11.9z"/></svg>';
+function payHtml(pay){
+  if(pay==="bkash") return '<span class="paybadge bkash">🕊️ bKash</span>'+L(" বিকাশ","");
+  if(pay==="nagad") return '<span class="paybadge nagad">'+L("নগদ","Nagad")+'</span>'+L(" নগদ (Nagad)","");
+  return L("💵 ক্যাশ অন ডেলিভারি","💵 Cash on Delivery");
+}
+
+$("checkoutForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = $("inName").value.trim();
+  var phone = $("inPhone").value.trim();
+  var addr = $("inAddr").value.trim();
+  var pay = selected("pay");
+  var trx = $("inTrx").value.trim().toUpperCase();
+  var ok = true;
+  ok = fieldBad("fName", name.length<3) && ok;
+  ok = fieldBad("fPhone", !/^01[3-9]\d{8}$/.test(phone)) && ok;
+  ok = fieldBad("fAddr", addr.length<8) && ok;
+  if(pay!=="cod") ok = fieldBad("fTrx", trx.length<6) && ok;
+  if(!ok){ toast(L("⚠️ লাল চিহ্নিত ঘরগুলো ঠিক করে লিখুন","⚠️ Please fix the fields marked in red")); return; }
+  if(!cartCount()){ toast(L("🧺 ঝুড়ি খালি","🧺 Your basket is empty")); return; }
+
+  var area = selected("area");
+  var sub = cartSubtotal(), del = deliveryCharge(area);
+  var order = {
+    invoice: makeInvoiceNo(),
+    name:name, phone:phone, addr:addr, area:area, pay:pay,
+    trx: pay==="cod" ? "" : trx,
+    items: cartItems().map(function(i){ return {bn:i.p.bn, en:i.p.en||"", unit:i.p.unit, price:i.p.price, qty:i.qty}; }),
+    subtotal:sub, delivery:del, total:sub+del,
+    status:0, time:new Date()
+  };
+  orders[order.invoice] = order;
+  lastInvoice = order.invoice;
+  cart = {}; renderGrid(); renderCart();
+  $("checkoutModal").classList.remove("show");
+  showSuccess(order);
+});
+
+function itemName(i){ return lang==="en" ? (i.en||i.bn) : i.bn; }
+function orderLinesText(o){
+  return o.items.map(function(i,idx){
+    return (idx+1)+". "+itemName(i)+" — "+bn(i.qty)+" "+unitLabel(i.unit)+" × "+taka(i.price)+" = "+taka(i.price*i.qty);
+  }).join("\n");
+}
+function showSuccess(o){
+  var rows = o.items.map(function(i){
+    return "<tr><td>"+esc(itemName(i))+"<br><small>"+bn(i.qty)+" "+esc(unitLabel(i.unit))+" × "+taka(i.price)+"</small></td>"
+      + '<td class="r bn">'+taka(i.price*i.qty)+"</td></tr>";
+  }).join("");
+  $("invoiceBox").innerHTML =
+      '<div class="shop">🧺 '+nameHtml(store.settings.shopName)+'</div>'
+    + '<div class="shopsub">'+L("অনলাইন মুদি দোকান • Online Grocery","Online Grocery Store")+'<br>📍 '+esc(locLabel())+'</div>'
+    + "<h4>"+L("🧾 ইনভয়েস নম্বর: ","🧾 Invoice No: ")+o.invoice+"</h4>"
+    + "<div style='line-height:1.75;font-size:15px'>👤 "+esc(o.name)+" &nbsp;•&nbsp; 📱 "+bn(o.phone)+"<br>"
+    + "🏠 "+esc(o.addr)+"<br>"
+    + "🚚 "+L(o.area==="inside"?"ঢাকার ভিতরে":"ঢাকার বাইরে", o.area==="inside"?"Inside Dhaka":"Outside Dhaka")+" &nbsp;•&nbsp; "+payHtml(o.pay)
+    + (o.trx ? "<br>🧾 TrxID: <b>"+esc(o.trx)+"</b>" : "") + "</div>"
+    + "<table><tr><th>"+L("পণ্য","Product")+"</th><th class='r'>"+L("দাম","Price")+"</th></tr>"+rows
+    + "<tr><td>"+L("🧺 পণ্যের মোট","🧺 Products total")+"</td><td class='r bn'>"+taka(o.subtotal)+"</td></tr>"
+    + "<tr><td>"+L("🚚 ডেলিভারি চার্জ","🚚 Delivery charge")+"</td><td class='r bn'>"+taka(o.delivery)+"</td></tr>"
+    + "<tr><td><b>"+L("💰 সর্বমোট","💰 Grand total")+"</b></td><td class='r bn'><b>"+taka(o.total)+"</b></td></tr></table>";
+
+  var msg = L("আসসালামু আলাইকুম! "+store.settings.shopName+" থেকে অর্ডার করছি।\n",
+              "Assalamu Alaikum! I am ordering from "+store.settings.shopName+".\n")
+    + L("🧾 ইনভয়েস: ","🧾 Invoice: ")+o.invoice+"\n"
+    + L("👤 নাম: ","👤 Name: ")+o.name+L("\n📱 মোবাইল: ","\n📱 Mobile: ")+o.phone+L("\n🏠 ঠিকানা: ","\n🏠 Address: ")+o.addr+"\n"
+    + L("🚚 এলাকা: ","🚚 Area: ")+L(o.area==="inside"?"ঢাকার ভিতরে":"ঢাকার বাইরে", o.area==="inside"?"Inside Dhaka":"Outside Dhaka")+"\n"
+    + L("💳 পেমেন্ট: ","💳 Payment: ")+payLabel(o.pay).replace(/^[^ ]+ /,"")+(o.trx?" (TrxID: "+o.trx+")":"")+"\n"
+    + "----------------\n"+orderLinesText(o)+"\n----------------\n"
+    + L("🧺 পণ্যের মোট: ","🧺 Products total: ")+taka(o.subtotal)+L("\n🚚 ডেলিভারি: ","\n🚚 Delivery: ")+taka(o.delivery)+L("\n💰 সর্বমোট: ","\n💰 Grand total: ")+taka(o.total);
+  $("waOrderBtn").href = "https://wa.me/"+waNumber()+"?text="+encodeURIComponent(msg);
+  $("dlInvoiceBtn").onclick = function(){ downloadInvoice(o); };
+  $("trackNowBtn").onclick = function(){
+    $("successModal").classList.remove("show");
+    $("trackInput").value = o.invoice;
+    showTracking(o.invoice);
+    $("tracking").scrollIntoView({behavior:"smooth"});
+  };
+  $("successModal").classList.add("show");
+  $("successModal").scrollTop = 0;
+}
+function downloadInvoice(o){
+  var text = store.settings.shopName+L(" — অনলাইন মুদি দোকান\n"," — Online Grocery Store\n")
+    + "📍 "+locLabel()+"\n"
+    + "============================\n"
+    + L("ইনভয়েস নম্বর: ","Invoice No: ")+o.invoice+"\n"
+    + L("নাম: ","Name: ")+o.name+L("\nমোবাইল: ","\nMobile: ")+o.phone+L("\nঠিকানা: ","\nAddress: ")+o.addr+"\n"
+    + L("এলাকা: ","Area: ")+L(o.area==="inside"?"ঢাকার ভিতরে":"ঢাকার বাইরে", o.area==="inside"?"Inside Dhaka":"Outside Dhaka")+"\n"
+    + L("পেমেন্ট: ","Payment: ")+payLabel(o.pay).replace(/^[^ ]+ /,"")+(o.trx?" (TrxID: "+o.trx+")":"")+"\n"
+    + "----------------------------\n"+orderLinesText(o)+"\n----------------------------\n"
+    + L("পণ্যের মোট: ","Products total: ")+taka(o.subtotal)+L("\nডেলিভারি চার্জ: ","\nDelivery charge: ")+taka(o.delivery)+L("\nসর্বমোট: ","\nGrand total: ")+taka(o.total)+"\n"
+    + L("============================\nধন্যবাদ! আবার অর্ডার করুন।","============================\nThank you! Please order again.");
+  var blob = new Blob(["\ufeff"+text], {type:"text/plain;charset=utf-8"});
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "invoice-"+o.invoice+".txt";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+  toast(L("⬇️ ইনভয়েস ডাউনলোড হয়েছে","⬇️ Invoice downloaded"));
+}
+
+/* ================= tracking ================= */
+function stages(){
+  return [
+    {emoji:"🧾", title:L("অর্ডার গৃহীত হয়েছে","Order received"),       desc:L("আপনার অর্ডারটি আমরা পেয়েছি।","We have received your order.")},
+    {emoji:"📦", title:L("প্যাকিং চলছে","Packing in progress"),        desc:L("পণ্য যাচাই করে প্যাকেট করা হচ্ছে।","Your products are being checked and packed.")},
+    {emoji:"🚚", title:L("ডেলিভারিতে বের হয়েছে","Out for delivery"), desc:L("ডেলিভারি ম্যান আপনার ঠিকানার পথে।","The delivery man is on the way to your address.")},
+    {emoji:"✅", title:L("ডেলিভারি সম্পন্ন","Delivered"),              desc:L("পণ্য পৌঁছে দেওয়া হয়েছে। ধন্যবাদ!","Your products have been delivered. Thank you!")}
+  ];
+}
+function showTracking(inv){
+  inv = String(inv||"").trim().toUpperCase();
+  var box = $("trackResult");
+  box.classList.add("show");
+  var o = orders[inv];
+  if(!o){
+    box.innerHTML = '<div class="invmeta">❌ <b>'+esc(inv||"—")+'</b> — '+L("এই ইনভয়েস নম্বরে কোনো অর্ডার পাওয়া যায়নি।<br>নম্বরটি ঠিকমতো লিখেছেন কিনা যাচাই করুন। অর্ডারের পর পাওয়া ইনভয়েস নম্বরটিই এখানে লিখতে হবে।","No order was found with this invoice number.<br>Please check that you typed the number correctly. Enter the invoice number you received after ordering.")+'</div>';
+    return;
+  }
+  var tl = stages().map(function(s,idx){
+    var done = idx<=o.status;
+    return '<div class="tl'+(done?" done":"")+'"><span class="dot">'+(done?"✓":s.emoji)+'</span>'
+      + "<div><h4>"+s.emoji+" "+s.title+"</h4><p>"+s.desc+"</p></div></div>";
+  }).join("");
+  box.innerHTML =
+      '<div class="invmeta">'+L("🧾 ইনভয়েস: ","🧾 Invoice: ")+'<b>'+o.invoice+'</b> &nbsp;•&nbsp; 👤 '+esc(o.name)
+    + L(" &nbsp;•&nbsp; 💰 সর্বমোট: "," &nbsp;•&nbsp; 💰 Grand total: ")+"<b class='bn'>"+taka(o.total)+"</b><br>"
+    + "💳 "+payHtml(o.pay)+(o.trx?" &nbsp;•&nbsp; TrxID: <b>"+esc(o.trx)+"</b>":"")
+    + " &nbsp;•&nbsp; 🚚 "+L(o.area==="inside"?"ঢাকার ভিতরে":"ঢাকার বাইরে", o.area==="inside"?"Inside Dhaka":"Outside Dhaka")+"</div>"
+    + '<div class="timeline">'+tl+"</div>"
+    + '<p style="color:var(--muted);font-size:14px;margin:10px 0 0">'+WA_LOGO+L(" কোনো সমস্যা হলে WhatsApp করুন: "," If there is any problem, WhatsApp us: ")
+    + '<a href="https://wa.me/'+waNumber()+'" target="_blank" rel="noopener" style="color:var(--green2);font-weight:700">'+fmtPhone(store.settings.whatsapp)+'</a></p>';
+}
+$("trackForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  showTracking($("trackInput").value);
+});
+
+
+/* ================= settings / notices / admin ================= */
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function nameHtml(n){
+  var w = String(n||"").trim().split(/\s+/).filter(Boolean);
+  if(w.length<2) return esc(n||"");
+  return esc(w.slice(0,-1).join(" "))+" <em>"+esc(w[w.length-1])+"</em>";
+}
+function fmtPhone(num){
+  var d = String(num||"").replace(/\D/g,"");
+  if(!d) return bn(String(num||""));
+  if(d.indexOf("880")===0 && d.length===13) return bn("0"+d.slice(3));
+  return (d.charAt(0)==="0" ? "" : "+") + bn(d);
+}
+function fmtDate(t){
+  try{
+    return new Date(t).toLocaleString(lang==="en"?"en-GB":"bn-BD",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit"});
+  }catch(e){ return bn(new Date(t).toLocaleString()); }
+}
+function applySettings(){
+  var st = store.settings;
+  $("shopName").innerHTML = nameHtml(st.shopName);
+  $("shopName").setAttribute("aria-label", st.shopName+L(" — ক্লিক করলে পেজের উপরে যাবেন"," — click to go to the top of the page"));
+  $("footBrand").innerHTML = "🧺 "+nameHtml(st.shopName);
+  $("copyName").textContent = "© "+st.shopName+L(" — সর্বস্বত্ব সংরক্ষিত"," — All rights reserved");
+  document.title = st.shopName+L(" — অনলাইন মুদি দোকান"," — Online Grocery Store");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-loclink]"), function(a){
+    a.href = "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(st.location);
+    a.textContent = "📍 "+locLabel()+(a.getAttribute("data-suffix")||"");
+  });
+  $("waLink").href = "https://wa.me/"+waNumber();
+  $("waLink").innerHTML = WA_LOGO+" WhatsApp: "+esc(fmtPhone(st.whatsapp));
+  $("callLink").href = "tel:+"+String(st.call||"").replace(/\D/g,"");
+  $("callLink").textContent = L("📞 কল করুন: ","📞 Call: ")+fmtPhone(st.call);
+  Array.prototype.forEach.call(document.querySelectorAll(".bkashNum"), function(el){
+    el.textContent = bn(st.bkash||"");
+  });
+  $("copyDel").textContent = L("🚚 ঢাকার ভিতরে ","🚚 Inside Dhaka ")+taka(deliveryCharge("inside"))+L(" • ঢাকার বাইরে "," • Outside Dhaka ")+taka(deliveryCharge("outside"));
+  $("areaInTxt").textContent = L("ডেলিভারি চার্জ ","Delivery charge ")+taka(deliveryCharge("inside"));
+  $("areaOutTxt").textContent = L("ডেলিভারি চার্জ ","Delivery charge ")+taka(deliveryCharge("outside"));
+  refreshCheckout();
+}
+function saveAll(){
+  saveStore(); applySettings(); renderCats(); renderGrid(); renderCart(); renderBell();
+  if(adminUnlocked) renderAdminLists();
+}
+
+/* ---------- notices bell ---------- */
+function lastReadAt(){
+  try{ return +localStorage.getItem(READ_KEY)||0; }catch(e){ return 0; }
+}
+function markNoticesRead(){
+  try{ localStorage.setItem(READ_KEY, String(Date.now())); }catch(e){}
+}
+function renderBell(){
+  var t = lastReadAt();
+  var n = store.notices.filter(function(x){ return x.time>t; }).length;
+  var b = $("bellCount");
+  b.hidden = n===0;
+  b.textContent = bn(n);
+}
+function noticeHtml(x){
+  return '<div class="notice">'
+    + (x.img ? '<img src="'+esc(x.img)+'" alt="'+L("নোটিসের ছবি","Notice photo")+'" loading="lazy" decoding="async">' : '')
+    + (noticeText(x) ? '<p>'+esc(noticeText(x))+'</p>' : '')
+    + '<div class="when">🕘 '+fmtDate(x.time)+'</div></div>';
+}
+$("bellBtn").addEventListener("click", function(){
+  var list = store.notices.slice().sort(function(a,b){ return b.time-a.time; });
+  $("noticeList").innerHTML = list.length ? list.map(noticeHtml).join("")
+    : '<div class="admempty"><span style="font-size:48px">🔔</span><br>'+L("এখনো কোনো নোটিস নেই।","No notices yet.")+'</div>';
+  $("noticeModal").classList.add("show");
+  $("noticeModal").scrollTop = 0;
+  markNoticesRead(); renderBell();
+});
+
+/* ---------- confirm ---------- */
+var confirmCb = null;
+function openConfirm(msg, cb){
+  $("confirmText").textContent = msg;
+  confirmCb = cb;
+  $("confirmModal").classList.add("show");
+}
+$("confirmYes").addEventListener("click", function(){
+  $("confirmModal").classList.remove("show");
+  var cb = confirmCb; confirmCb = null;
+  if(cb) cb();
+});
+$("confirmNo").addEventListener("click", function(){
+  $("confirmModal").classList.remove("show"); confirmCb = null;
+});
+
+/* ---------- photo upload (resize so device storage stays light) ---------- */
+function readPhoto(file, cb){
+  if(!file) return;
+  var reader = new FileReader();
+  reader.onload = function(){
+    var img = new Image();
+    img.onload = function(){
+      var max = 700, w = img.width, h = img.height;
+      if(w>max || h>max){ var r = Math.min(max/w, max/h); w = Math.round(w*r); h = Math.round(h*r); }
+      var c = document.createElement("canvas"); c.width = w; c.height = h;
+      c.getContext("2d").drawImage(img,0,0,w,h);
+      cb(c.toDataURL("image/jpeg",0.82));
+    };
+    img.onerror = function(){ toast(L("⚠️ ছবিটা পড়া যায়নি, অন্য ছবি দিন","⚠️ The photo could not be read, please choose another")); };
+    img.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+}
+function showPreview(imgId, btnId, data){
+  var im = $(imgId);
+  if(data){ im.src = data; im.hidden = false; $(btnId).hidden = false; }
+  else{ im.removeAttribute("src"); im.hidden = true; $(btnId).hidden = true; }
+}
+
+/* ---------- admin gate ---------- */
+var adminUnlocked = false;
+var editingId = null, pfImg = "", nfImg = "";
+$("adminBtn").addEventListener("click", function(){
+  $("adminModal").classList.add("show");
+  $("adminModal").scrollTop = 0;
+  if(adminUnlocked){ showPanel(); }
+  else{
+    $("pinGate").hidden = false; $("adminPanel").hidden = true;
+    $("pinInput").value = ""; $("pinErr").textContent = "";
+    var firstTime = !store.pinHash;
+    $("pinTitle").textContent = firstTime ? L("নতুন অ্যাডমিন PIN বসান","Set a New Admin PIN") : L("অ্যাডমিন PIN দিন","Enter Admin PIN");
+    $("pinHint").textContent = firstTime
+      ? L("এই ডিভাইসে এখনো PIN বসানো হয়নি। মালিক নিজে ৪–৮ সংখ্যার একটি PIN বসান — পরেরবার এই PIN দিয়েই ঢুকতে হবে। এটি এই ডিভাইসের লক মাত্র, আসল নিরাপত্তা নয়।",
+          "No PIN has been set on this device yet. The owner should set a 4–8 digit PIN — next time you will enter with this PIN. This is only a lock on this device, not real security.")
+      : L("এটি এই ডিভাইসের লক মাত্র, আসল নিরাপত্তা নয় — Firebase/backend যুক্ত হলে Gmail লগইনই আসল নিরাপত্তা দেবে।",
+          "This is only a lock on this device, not real security — once Firebase/backend is connected, Gmail login will provide the real security.");
+    $("pinUnlock").textContent = firstTime ? L("🔐 PIN বসিয়ে ঢুকুন","🔐 Set PIN & Enter") : L("🔓 ঢুকুন","🔓 Enter");
+    setTimeout(function(){ $("pinInput").focus(); }, 60);
+  }
+});
+function tryUnlock(){
+  if(!store.pinHash){
+    var np = $("pinInput").value.trim();
+    if(!/^\d{4,8}$/.test(np)){
+      $("pinErr").textContent = L("⚠️ PIN ৪–৮টি সংখ্যা হতে হবে।","⚠️ The PIN must be 4–8 digits.");
+      $("pinInput").focus(); return;
+    }
+    store.pinHash = hashPin(np);
+    saveStore();
+    adminUnlocked = true;
+    $("pinInput").value = "";
+    showPanel();
+    toast(L("🔐 PIN বসানো হয়েছে — মনে রাখবেন!","🔐 PIN set — remember it!"));
+    return;
+  }
+  if(hashPin($("pinInput").value) === store.pinHash){
+    adminUnlocked = true;
+    $("pinInput").value = "";
+    showPanel();
+    toast(L("👨‍💼 স্বাগতম! অ্যাডমিন প্যানেল খুলেছে","👨‍💼 Welcome! Admin panel opened"));
+  }else{
+    $("pinErr").textContent = L("❌ PIN ভুল হয়েছে, আবার চেষ্টা করুন।","❌ Wrong PIN, please try again.");
+    $("pinInput").value = ""; $("pinInput").focus();
+  }
+}
+$("pinUnlock").addEventListener("click", tryUnlock);
+$("pinInput").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); tryUnlock(); } });
+$("adminLock").addEventListener("click", function(){
+  adminUnlocked = false;
+  $("adminModal").classList.remove("show");
+  toast(L("🔒 অ্যাডমিন প্যানেল লক হয়েছে","🔒 Admin panel locked"));
+});
+function showPanel(){
+  $("pinGate").hidden = true;
+  $("adminPanel").hidden = false;
+  fillSettings();
+  renderAdminLists();
+}
+$("admTabs").addEventListener("click", function(e){
+  var b = e.target.closest("[data-tab]"); if(!b) return;
+  var tab = b.getAttribute("data-tab");
+  Array.prototype.forEach.call($("admTabs").querySelectorAll(".tabbtn"), function(x){
+    x.classList.toggle("on", x===b);
+  });
+  ["products","notices","settings","trash","backup"].forEach(function(id){
+    $("sec-"+id).hidden = id!==tab;
+  });
+});
+
+/* ---------- admin: products ---------- */
+function fillCatSelect(){
+  $("pfCat").innerHTML = CATS.slice(1).map(function(c){
+    return '<option value="'+c.id+'">'+c.emoji+" "+esc(catLabel(c))+'</option>';
+  }).join("");
+  Array.prototype.forEach.call($("unitList").options, function(o){ o.textContent = unitLabel(o.value); });
+  $("emojiPick").innerHTML = ["🌴","🍯","🫒","🌱","🥜","🍚","🫘","🌾","🧂","🥚","🥛","🥔","🧅","🧄","🍅","🌶️","🥬","🍌","🍎","🍊","🍪","🍰","🍞","🧁","🍬","🍫","🍦","☕","💧","🐝","🧺"]
+    .map(function(e){ return '<button type="button" data-emoji="'+e+'" aria-label="'+L("আইকন ","Icon ")+e+'">'+e+'</button>'; }).join("");
+}
+$("emojiPick").addEventListener("click", function(e){
+  var b = e.target.closest("[data-emoji]"); if(!b) return;
+  $("pfEmoji").value = b.getAttribute("data-emoji");
+});
+$("pfPhoto").addEventListener("change", function(){
+  readPhoto(this.files[0], function(data){ pfImg = data; showPreview("pfPreview","pfRemovePhoto",data); });
+  this.value = "";
+});
+$("pfRemovePhoto").addEventListener("click", function(){ pfImg = ""; showPreview("pfPreview","pfRemovePhoto",""); });
+function resetProductForm(){
+  editingId = null; pfImg = "";
+  $("productForm").reset();
+  $("pfUnit").value = "কেজি"; $("pfEmoji").value = "🧺";
+  showPreview("pfPreview","pfRemovePhoto","");
+  $("pfTitle").textContent = L("➕ নতুন পণ্য যোগ করুন","➕ Add a New Product");
+  $("pfSave").textContent = L("➕ পণ্য যোগ করুন","➕ Add Product");
+  $("pfCancel").hidden = true;
+}
+$("pfCancel").addEventListener("click", resetProductForm);
+$("productForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = $("pfName").value.trim();
+  var price = parseFloat($("pfPrice").value);
+  var old = parseFloat($("pfOld").value);
+  if(name.length<2){ toast(L("⚠️ পণ্যের নাম লিখুন","⚠️ Write the product name")); $("pfName").focus(); return; }
+  if(!(price>0)){ toast(L("⚠️ সঠিক দাম লিখুন","⚠️ Write a correct price")); $("pfPrice").focus(); return; }
+  var data = {
+    bn:name, en:$("pfEn").value.trim(), cat:$("pfCat").value,
+    unit:$("pfUnit").value.trim()||"পিস", price:Math.round(price),
+    old:(old>price ? Math.round(old) : 0), tag:$("pfTag").value.trim(),
+    emoji:$("pfEmoji").value.trim()||"🧺", img:pfImg
+  };
+  if(editingId!==null){
+    var p = product(editingId);
+    if(p){ for(var k in data) p[k] = data[k]; }
+    toast(L("✅ পণ্য আপডেট হয়েছে: ","✅ Product updated: ")+name);
+  }else{
+    var nid = products.reduce(function(m,x){ return Math.max(m,x.id||0); },0)+1;
+    data.id = nid; data.bg = "#e3efe0"; data.hidden = false;
+    products.unshift(data);
+    toast(L("✅ নতুন পণ্য যোগ হয়েছে: ","✅ New product added: ")+name);
+  }
+  resetProductForm();
+  saveAll();
+});
+function startEditProduct(id){
+  var p = product(id); if(!p) return;
+  editingId = id; pfImg = p.img||"";
+  $("pfName").value = p.bn||""; $("pfEn").value = p.en||"";
+  $("pfCat").value = p.cat||CATS[1].id; $("pfUnit").value = p.unit||"পিস";
+  $("pfPrice").value = p.price||""; $("pfOld").value = p.old||"";
+  $("pfTag").value = p.tag||""; $("pfEmoji").value = p.emoji||"🧺";
+  showPreview("pfPreview","pfRemovePhoto",pfImg);
+  $("pfTitle").textContent = L("✏️ পণ্য সম্পাদনা: ","✏️ Edit Product: ")+prodName(p);
+  $("pfSave").textContent = L("💾 পরিবর্তন সেভ করুন","💾 Save Changes");
+  $("pfCancel").hidden = false;
+  $("productForm").scrollIntoView({behavior:"smooth", block:"start"});
+}
+function deleteProduct(id){
+  var p = product(id); if(!p) return;
+  openConfirm(L("“"+p.bn+"” পণ্যটি মুছে ফেলবেন? ♻️ ফিরিয়ে আনুন থেকে পরে ফেরত আনা যাবে।",
+                "Delete the product “"+prodName(p)+"”? You can bring it back later from ♻️ Restore."), function(){
+    store.trash.unshift({kind:"product", item:clone(p), at:Date.now()});
+    products = products.filter(function(x){ return x.id!==id; });
+    delete cart[id];
+    if(editingId===id) resetProductForm();
+    saveAll();
+    toast(L("🗑️ পণ্য মুছে ফেলা হয়েছে — ♻️ ফিরিয়ে আনুনে আছে","🗑️ Product deleted — it is in ♻️ Restore"));
+  });
+}
+$("admProductList").addEventListener("click", function(e){
+  var b = e.target.closest("[data-act]"); if(!b) return;
+  var id = +b.getAttribute("data-id"), act = b.getAttribute("data-act");
+  if(act==="edit") startEditProduct(id);
+  else if(act==="del") deleteProduct(id);
+  else if(act==="hide"){
+    var p = product(id); if(!p) return;
+    p.hidden = !p.hidden;
+    if(p.hidden) delete cart[id];
+    saveAll();
+    toast(p.hidden ? L("🙈 পণ্য লুকানো হয়েছে: ","🙈 Product hidden: ")+prodName(p) : L("👁️ পণ্য দেখানো হচ্ছে: ","👁️ Product shown: ")+prodName(p));
+  }
+});
+
+/* ---------- admin: notices ---------- */
+$("nfPhoto").addEventListener("change", function(){
+  readPhoto(this.files[0], function(data){ nfImg = data; showPreview("nfPreview","nfRemovePhoto",data); });
+  this.value = "";
+});
+$("nfRemovePhoto").addEventListener("click", function(){ nfImg = ""; showPreview("nfPreview","nfRemovePhoto",""); });
+$("noticeForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var text = $("nfText").value.trim();
+  if(!text && !nfImg){ toast(L("⚠️ নোটিসের লেখা বা ছবি দিন","⚠️ Add notice text or a photo")); $("nfText").focus(); return; }
+  store.notices.unshift({id:Date.now(), text:text, img:nfImg, time:Date.now()});
+  $("noticeForm").reset(); nfImg = "";
+  showPreview("nfPreview","nfRemovePhoto","");
+  markNoticesRead();
+  saveAll();
+  toast(L("📢 নোটিস প্রকাশ হয়েছে — কাস্টমারের 🔔 বেলে দেখাবে","📢 Notice published — customers will see it on the 🔔 bell"));
+});
+$("admNoticeList").addEventListener("click", function(e){
+  var b = e.target.closest("[data-ndel]"); if(!b) return;
+  var id = +b.getAttribute("data-ndel");
+  var x = null;
+  store.notices.forEach(function(n){ if(n.id===id) x = n; });
+  if(!x) return;
+  openConfirm(L("এই নোটিসটি মুছে ফেলবেন? ♻️ ফিরিয়ে আনুন থেকে পরে ফেরত আনা যাবে।","Delete this notice? You can bring it back later from ♻️ Restore."), function(){
+    store.trash.unshift({kind:"notice", item:clone(x), at:Date.now()});
+    store.notices = store.notices.filter(function(n){ return n.id!==id; });
+    saveAll();
+    toast(L("🗑️ নোটিস মুছে ফেলা হয়েছে","🗑️ Notice deleted"));
+  });
+});
+
+/* ---------- admin: settings + PIN ---------- */
+function fillSettings(){
+  var st = store.settings;
+  $("sfName").value = st.shopName||""; $("sfLoc").value = st.location||"";
+  $("sfWa").value = st.whatsapp||""; $("sfCall").value = st.call||"";
+  $("sfBkash").value = st.bkash||""; $("sfNagad").value = st.nagad||"";
+  $("sfDelIn").value = st.deliveryInside; $("sfDelOut").value = st.deliveryOutside;
+  $("sfGmail").value = st.ownerGmail||""; $("sfFirebase").value = st.firebase||"";
+}
+$("settingsForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = $("sfName").value.trim(), loc = $("sfLoc").value.trim();
+  var delIn = parseFloat($("sfDelIn").value), delOut = parseFloat($("sfDelOut").value);
+  var gmail = $("sfGmail").value.trim();
+  if(!name){ toast(L("⚠️ দোকানের নাম লিখুন","⚠️ Write the shop name")); return; }
+  if(!loc){ toast(L("⚠️ লোকেশন লিখুন","⚠️ Write the location")); return; }
+  if(isNaN(delIn)||delIn<0||isNaN(delOut)||delOut<0){ toast(L("⚠️ ডেলিভারি চার্জ সঠিক সংখ্যায় লিখুন","⚠️ Write the delivery charges as correct numbers")); return; }
+  if(gmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(gmail)){ toast(L("⚠️ Gmail ঠিকানা ঠিকমতো লিখুন","⚠️ Write the Gmail address correctly")); return; }
+  store.settings = {
+    shopName:name, location:loc,
+    whatsapp:$("sfWa").value.replace(/[^\d]/g,""),
+    call:$("sfCall").value.replace(/[^\d]/g,""),
+    bkash:$("sfBkash").value.trim(), nagad:$("sfNagad").value.trim(),
+    deliveryInside:Math.round(delIn), deliveryOutside:Math.round(delOut),
+    ownerGmail:gmail, firebase:$("sfFirebase").value.trim()
+  };
+  saveAll();
+  toast(L("✅ সেটিংস সেভ হয়েছে — ওয়েবসাইটে আপডেট দেখুন","✅ Settings saved — see the update on the website"));
+});
+$("pinForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var a = $("newPin").value.trim(), b = $("newPin2").value.trim();
+  if(!/^\d{4,8}$/.test(a)){ toast(L("⚠️ PIN ৪–৮টি সংখ্যা হতে হবে","⚠️ The PIN must be 4–8 digits")); return; }
+  if(a!==b){ toast(L("⚠️ দুইবার লেখা PIN মিলছে না","⚠️ The two PINs do not match")); return; }
+  store.pinHash = hashPin(a);
+  $("pinForm").reset();
+  saveStore();
+  toast(L("🔐 PIN বদলানো হয়েছে — মনে রাখবেন!","🔐 PIN changed — remember it!"));
+});
+
+/* ---------- admin: trash ---------- */
+$("admTrashList").addEventListener("click", function(e){
+  var b = e.target.closest("[data-tact]"); if(!b) return;
+  var idx = +b.getAttribute("data-idx"), act = b.getAttribute("data-tact");
+  var t = store.trash[idx]; if(!t) return;
+  if(act==="restore"){
+    store.trash.splice(idx,1);
+    if(t.kind==="product"){
+      if(product(t.item.id)) t.item.id = products.reduce(function(m,x){ return Math.max(m,x.id||0); },0)+1;
+      products.unshift(t.item);
+      toast(L("♻️ পণ্য ফিরিয়ে আনা হয়েছে: ","♻️ Product restored: ")+prodName(t.item));
+    }else{
+      store.notices.unshift(t.item);
+      toast(L("♻️ নোটিস ফিরিয়ে আনা হয়েছে","♻️ Notice restored"));
+    }
+    saveAll();
+  }else if(act==="purge"){
+    openConfirm(L("একেবারে মুছে ফেলবেন? এরপর আর ফিরিয়ে আনা যাবে না।","Delete permanently? It cannot be restored after this."), function(){
+      store.trash.splice(idx,1);
+      saveAll();
+      toast(L("🗑️ একেবারে মুছে ফেলা হয়েছে","🗑️ Permanently deleted"));
+    });
+  }
+});
+
+/* ---------- admin: backup ---------- */
+$("exportBtn").addEventListener("click", function(){
+  saveStore();
+  var d = new Date();
+  var stamp = d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  var blob = new Blob([JSON.stringify(store,null,2)], {type:"application/json"});
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "oliullah-store-backup-"+stamp+".json";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+  toast(L("⬇️ ব্যাকআপ ডাউনলোড হয়েছে — নিরাপদে রাখুন","⬇️ Backup downloaded — keep it safe"));
+});
+$("importFile").addEventListener("change", function(){
+  var file = this.files[0]; this.value = "";
+  if(!file) return;
+  var reader = new FileReader();
+  reader.onload = function(){
+    var data = null;
+    try{ data = JSON.parse(reader.result); }catch(e){}
+    if(!data || !Array.isArray(data.products) || !data.settings){
+      toast(L("⚠️ এটা সঠিক ব্যাকআপ ফাইল নয়","⚠️ This is not a correct backup file")); return;
+    }
+    openConfirm(L("ব্যাকআপ ফিরিয়ে আনলে এখনকার সব পণ্য, নোটিস আর সেটিংস বদলে যাবে। নিশ্চিত?","Restoring the backup will replace all current products, notices and settings. Are you sure?"), function(){
+      store = normalizeStore(data);
+      products = store.products;
+      cart = {};
+      resetProductForm();
+      fillSettings();
+      saveAll();
+      toast(L("✅ ব্যাকআপ ফিরিয়ে আনা হয়েছে","✅ Backup restored"));
+    });
+  };
+  reader.readAsText(file);
+});
+$("resetBtn").addEventListener("click", function(){
+  openConfirm(L("সব পণ্য, নোটিস, সেটিংস মুছে প্রথম অবস্থায় ফিরবেন? PIN-ও মুছে যাবে, পরে নতুন PIN বসাতে হবে।","Delete all products, notices and settings and return to the original state? The PIN will also be deleted; you will need to set a new PIN afterwards."), function(){
+    store = defaultStore();
+    products = store.products;
+    cart = {};
+    resetProductForm();
+    fillSettings();
+    saveAll();
+    toast(L("♻️ সব রিসেট হয়েছে — প্রথম অবস্থায় ফিরেছে","♻️ Everything reset — back to the original state"));
+  });
+});
+
+/* ---------- admin lists ---------- */
+function thumbHtml(p){
+  return '<span class="th" style="background:'+(p.bg||"#e3efe0")+'">'
+    + (p.img ? '<img src="'+esc(p.img)+'" alt="" loading="lazy" decoding="async">' : esc(p.emoji||"🧺")) + '</span>';
+}
+function renderAdminLists(){
+  $("tabProdCount").textContent = "("+bn(products.length)+")";
+  $("admProdCount").textContent = L("— মোট "+bn(products.length)+"টি","— "+bn(products.length)+" in total");
+  $("tabTrashCount").textContent = store.trash.length ? "("+bn(store.trash.length)+")" : "";
+  $("admProductList").innerHTML = products.length ? products.map(function(p){
+    return '<div class="admrow">'+thumbHtml(p)
+      + '<div class="info"><b>'+esc(prodName(p))+(p.hidden?'<span class="hidetag">'+L("🙈 লুকানো","🙈 Hidden")+'</span>':'')+'</b>'
+      + '<small>'+catName(p.cat).emoji+" "+esc(catLabel(catName(p.cat)))+" • "+taka(p.price)+" / "+esc(unitLabel(p.unit))
+      + (p.old>p.price ? L(" • আগের দাম "," • Old price ")+taka(p.old) : "")+'</small></div>'
+      + '<div class="acts">'
+      + '<button type="button" class="smbtn" data-act="edit" data-id="'+p.id+'">'+L("✏️ সম্পাদনা","✏️ Edit")+'</button>'
+      + '<button type="button" class="smbtn" data-act="hide" data-id="'+p.id+'">'+(p.hidden?L("👁️ দেখান","👁️ Show"):L("🙈 লুকান","🙈 Hide"))+'</button>'
+      + '<button type="button" class="smbtn red" data-act="del" data-id="'+p.id+'">'+L("🗑️ মুছুন","🗑️ Delete")+'</button>'
+      + '</div></div>';
+  }).join("") : '<div class="admempty">'+L("📦 কোনো পণ্য নেই — উপরে থেকে যোগ করুন।","📦 No products — add one from above.")+'</div>';
+
+  var notices = store.notices.slice().sort(function(a,b){ return b.time-a.time; });
+  $("admNoticeList").innerHTML = notices.length ? notices.map(function(x){
+    return '<div class="admrow">'
+      + '<span class="th">'+(x.img ? '<img src="'+esc(x.img)+'" alt="" loading="lazy" decoding="async">' : "📢")+'</span>'
+      + '<div class="info"><b>'+esc((noticeText(x)||L("ছবির নোটিস","Photo notice")).slice(0,90))+'</b>'
+      + '<small>🕘 '+fmtDate(x.time)+'</small></div>'
+      + '<div class="acts"><button type="button" class="smbtn red" data-ndel="'+x.id+'">'+L("🗑️ মুছুন","🗑️ Delete")+'</button></div></div>';
+  }).join("") : '<div class="admempty">'+L("🔔 কোনো নোটিস নেই।","🔔 No notices.")+'</div>';
+
+  $("admTrashList").innerHTML = store.trash.length ? store.trash.map(function(t,idx){
+    var isP = t.kind==="product";
+    return '<div class="admrow">'
+      + (isP ? thumbHtml(t.item)
+             : '<span class="th">'+(t.item.img ? '<img src="'+esc(t.item.img)+'" alt="" loading="lazy" decoding="async">' : "📢")+'</span>')
+      + '<div class="info"><b>'+(isP ? "📦 "+esc(prodName(t.item)) : "📢 "+esc((noticeText(t.item)||L("ছবির নোটিস","Photo notice")).slice(0,70)))+'</b>'
+      + '<small>'+L("🗑️ মোছা হয়েছে: ","🗑️ Deleted: ")+fmtDate(t.at)+'</small></div>'
+      + '<div class="acts">'
+      + '<button type="button" class="smbtn green" data-tact="restore" data-idx="'+idx+'">'+L("♻️ ফিরিয়ে আনুন","♻️ Restore")+'</button>'
+      + '<button type="button" class="smbtn red" data-tact="purge" data-idx="'+idx+'">'+L("🗑️ একেবারে মুছুন","🗑️ Delete permanently")+'</button>'
+      + '</div></div>';
+  }).join("") : '<div class="admempty">'+L("♻️ এখানে কিছু নেই — মুছে ফেলা পণ্য/নোটিস এখানে আসবে।","♻️ Nothing here — deleted products/notices will appear here.")+'</div>';
+}
+
+/* ================= init ================= */
+applyLang();
+</script>
+</body>
+</html>
